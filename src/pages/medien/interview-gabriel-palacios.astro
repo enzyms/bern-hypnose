@@ -1,0 +1,99 @@
+---
+import { YouTube } from '@astro-community/astro-embed-youtube';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import FormattedDate from '../../components/FormattedDate.astro';
+import VideoChapters from '../../components/VideoChapters.astro';
+import ArrowLeft from '../../icons/ArrowLeft.astro';
+import { interview, interviewPath, posterPath, isoDuration, formatDuration } from '../../data/medien';
+import { SITE_URL } from '../../utils/site-content';
+
+// Someone else's video: player, our own summary and the published chapters – no transcript.
+const pageUrl = `${SITE_URL}${interviewPath}`;
+const poster = posterPath(interview.youtubeId);
+const youtubeUrl = `https://www.youtube.com/watch?v=${interview.youtubeId}`;
+
+const schema = {
+    '@context': 'https://schema.org',
+    '@type': 'VideoObject',
+    '@id': `${pageUrl}#video`,
+    name: interview.title,
+    description: interview.summary,
+    thumbnailUrl: `${SITE_URL}${poster}`,
+    uploadDate: interview.publishDate.toISOString().slice(0, 10),
+    duration: isoDuration(interview.duration),
+    embedUrl: `https://www.youtube-nocookie.com/embed/${interview.youtubeId}`,
+    contentUrl: youtubeUrl,
+    inLanguage: 'de-CH',
+    creator: { '@type': 'Person', name: interview.channel, url: interview.channelUrl },
+    about: {
+        '@type': 'Person',
+        '@id': `${SITE_URL}/janine-aerni/#person`,
+        name: 'Janine Aerni',
+        url: `${SITE_URL}/janine-aerni/`
+    },
+    mainEntityOfPage: pageUrl,
+    hasPart: interview.chapters.map((c, i) => ({
+        '@type': 'Clip',
+        name: c.label,
+        startOffset: c.t,
+        endOffset: interview.chapters[i + 1]?.t ?? interview.duration,
+        url: `${youtubeUrl}&t=${c.t}s`
+    }))
+};
+---
+
+<BaseLayout
+    title={interview.pageTitle}
+    description={interview.summary}
+    image={{ src: poster, alt: interview.title }}
+    canonical={pageUrl}
+    pageType="article"
+    schema="none"
+    breadcrumbTitle={`Interview mit ${interview.channel}`}
+>
+    <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+    <article class="mb-20">
+        <header class="mb-8 relative">
+            <a class="flex items-center absolute text-red-500 hover:text-red-700 -mt-8 text-sm font-bold" href="/medien/">
+                <ArrowLeft class="w-4 h-4 fill-current" />
+                <span>Medien & Videos</span>
+            </a>
+            <h1 class="text-balance text-3xl leading-tight font-black sm:text-5xl sm:leading-tight">{interview.title}</h1>
+            <p class="mt-4 text-sm opacity-70">
+                <FormattedDate date={interview.publishDate} /> · {formatDuration(interview.duration)} Min.
+            </p>
+        </header>
+
+        <div class="mb-8 overflow-hidden rounded-lg">
+            <YouTube
+                id={interview.youtubeId}
+                poster={poster}
+                title={interview.title}
+                playlabel={`Video abspielen: ${interview.title}`}
+            />
+        </div>
+
+        <p class="mb-10 text-lg sm:text-xl">{interview.summary}</p>
+
+        <section aria-labelledby="darum-gehts" class="mb-12 max-w-none prose prose-dante sm:prose-lg">
+            <h2 id="darum-gehts">Darum geht es im Gespräch</h2>
+            <ul>
+                <li>Wie ein Buch, das ihr Sohn las, den Stein ins Rollen brachte – und warum der Kopf trotzdem lange nicht bereit war.</li>
+                <li>Woher das Gefühl kommen kann, nicht zu genügen, und welche Rolle die Schulzeit dabei spielt.</li>
+                <li>Warum ein sicheres Backup und kleine Schritte aus der Komfortzone dem Nervensystem Zeit geben.</li>
+                <li>Die Ausbildung zur Hypnosetherapeutin, erste eigene Erfahrungen mit Hypnose und der Entscheid, vor Ausbildungsbeginn zu kündigen.</li>
+                <li>Begegnungen mit Klient:innen, die Janine bis heute berühren, und der Weg zur eigenen Praxis in Bern.</li>
+            </ul>
+        </section>
+
+        <section aria-labelledby="kapitel" class="mb-10">
+            <h2 id="kapitel" class="mb-4 text-xl font-black">Kapitel</h2>
+            <VideoChapters youtubeId={interview.youtubeId} chapters={interview.chapters} />
+        </section>
+
+        <p class="text-sm opacity-70">
+            Ein Video von <a class="underline hover:text-red-600" href={interview.channelUrl} rel="noopener" target="_blank">{interview.channel}</a> ·
+            <a class="underline hover:text-red-600" href={youtubeUrl} rel="noopener" target="_blank">auf YouTube ansehen</a>
+        </p>
+    </article>
+</BaseLayout>

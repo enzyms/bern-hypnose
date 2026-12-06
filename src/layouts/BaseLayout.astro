@@ -21,7 +21,7 @@ const isHomepage = Astro.url.pathname === '/' || Astro.url.pathname === '';
     <head>
         <meta name="viewport" content="width=device-width,initial-scale=1" />
         <BaseHead {...head} />
-        {!isHomepage && <BreadcrumbSchema />}
+        {!isHomepage && <BreadcrumbSchema currentTitle={head.breadcrumbTitle} />}
         <script>
             if (localStorage.theme === 'dark') {
                 document.documentElement.classList.add('dark');

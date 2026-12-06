@@ -20,6 +20,7 @@
     const COLLECTION_LABEL: Record<string, string> = {
         blog: 'Blog',
         faq: 'FAQ',
+        videos: 'Video',
         pages: '',
         static: ''
     };

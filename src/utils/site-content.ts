@@ -1,4 +1,5 @@
 import { getCollection } from 'astro:content';
+import { interview, interviewPath } from '../data/medien';
 
 export const SITE_URL = 'https://bern-hypnose.ch';
 
@@ -10,7 +11,7 @@ export type SiteDocument = {
     description: string;
     /** Raw markdown body, MDX already stripped of imports/JSX */
     body: string;
-    collection: 'blog' | 'pages' | 'faq' | 'static';
+    collection: 'blog' | 'pages' | 'faq' | 'videos' | 'static';
     updated?: Date;
 };
 
@@ -22,6 +23,7 @@ export const STATIC_ROUTES: { path: string; title: string; description: string }
     { path: '/termin/', title: 'Termin buchen', description: 'Online einen Termin für eine Hypnosetherapie-Sitzung in Bern buchen.' },
     { path: '/gutschein/', title: 'Gutschein', description: 'Geschenkgutschein für eine Hypnosetherapie-Sitzung.' },
     { path: '/newsletter/', title: 'Newsletter', description: 'Newsletter von Bern Hypnose abonnieren.' },
+    { path: '/medien/', title: 'Medien & Videos', description: 'Interviews, Presseberichte und kurze Videos von Janine Aerni über Hypnosetherapie in Bern.' },
     { path: '/blog/', title: 'Blog', description: 'Blogartikel über Hypnose, Selbsthypnose und mentale Gesundheit.' },
     { path: '/app/start/', title: 'Geführte Kurzhypnose App', description: 'Kostenlose Selbsthypnose-Web-App von Bern Hypnose.' }
 ];
@@ -49,7 +51,12 @@ export function getSiteDocuments(): Promise<SiteDocument[]> {
 }
 
 async function buildSiteDocuments(): Promise<SiteDocument[]> {
-    const [blog, pages, faq] = await Promise.all([getCollection('blog'), getCollection('pages'), getCollection('faq')]);
+    const [blog, pages, faq, videos] = await Promise.all([
+        getCollection('blog'),
+        getCollection('pages'),
+        getCollection('faq'),
+        getCollection('videos', ({ data }) => !data.draft)
+    ]);
 
     const docs: SiteDocument[] = [];
 
@@ -88,6 +95,30 @@ async function buildSiteDocuments(): Promise<SiteDocument[]> {
             updated: entry.data.updatedDate
         });
     }
+
+    for (const entry of videos) {
+        const path = `/medien/${entry.id}/`;
+        docs.push({
+            path,
+            url: `${SITE_URL}${path}`,
+            title: entry.data.title,
+            description: entry.data.summary,
+            body: stripMdx(entry.body ?? ''),
+            collection: 'videos',
+            updated: entry.data.publishDate
+        });
+    }
+
+    // Third-party interview page: our summary + chapter titles (no transcript).
+    docs.push({
+        path: interviewPath,
+        url: `${SITE_URL}${interviewPath}`,
+        title: interview.pageTitle,
+        description: interview.summary,
+        body: [interview.summary, '', 'Kapitel:', ...interview.chapters.map((c) => `- ${c.label}`)].join('\n'),
+        collection: 'videos',
+        updated: interview.publishDate
+    });
 
     const sortedBlog = [...blog].sort((a, b) => b.data.publishDate.getTime() - a.data.publishDate.getTime());
     for (const entry of sortedBlog) {

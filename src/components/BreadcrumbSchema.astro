@@ -13,9 +13,11 @@
 
 interface Props {
     customPath?: string;
+    /** Overrides the name of the last crumb (the current page). */
+    currentTitle?: string;
 }
 
-const { customPath } = Astro.props;
+const { customPath, currentTitle } = Astro.props;
 const currentPath = customPath || Astro.url.pathname;
 
 // Remove trailing slash and split path
@@ -49,6 +51,7 @@ const pathNames: Record<string, string> = {
     'pruefungsangst-mit-hypnose': 'Prüfungsangst mit Hypnose',
     'diplomierte-hypnosetherapeutin': 'Diplomierte Hypnosetherapeutin',
     'klientinnenstimmen': 'Klient:innenstimmen',
+    'medien': 'Medien & Videos',
 };
 
 // Function to convert slug to title
@@ -76,7 +79,7 @@ segments.forEach((segment, index) => {
     breadcrumbItems.push({
         "@type": "ListItem",
         "position": index + 2,
-        "name": slugToTitle(segment),
+        "name": index === segments.length - 1 && currentTitle ? currentTitle : slugToTitle(segment),
         "item": `${currentUrl}/`
     });
 });

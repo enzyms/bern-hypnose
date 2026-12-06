@@ -1,0 +1,134 @@
+---
+import { type CollectionEntry, render } from 'astro:content';
+import { YouTube } from '@astro-community/astro-embed-youtube';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Button from '../../components/Button.astro';
+import FormattedDate from '../../components/FormattedDate.astro';
+import MediaTeaser from '../../components/MediaTeaser.astro';
+import ArrowLeft from '../../icons/ArrowLeft.astro';
+import { getPublishedVideos, videoUrl, posterPath, isoDuration, formatDuration } from '../../data/medien';
+import { SITE_URL } from '../../utils/site-content';
+
+export async function getStaticPaths() {
+    const videos = await getPublishedVideos();
+    return videos.map((video) => ({ params: { slug: video.id }, props: { video, videos } }));
+}
+
+type Props = { video: CollectionEntry<'videos'>; videos: CollectionEntry<'videos'>[] };
+
+const { video, videos } = Astro.props;
+const { title, youtubeId, publishDate, duration, summary, bodyKind, related } = video.data;
+const { Content } = await render(video);
+
+const pageUrl = videoUrl(video.id);
+const poster = posterPath(youtubeId);
+const others = videos.filter((v) => v.id !== video.id).slice(0, 4);
+
+// Plain-text transcript for the VideoObject (lets search engines read what is said).
+const transcript = (video.body ?? '').replace(/^#+\s.*$/gm, '').replace(/[*_]/g, '').replace(/\s+/g, ' ').trim();
+
+const schema = {
+    '@context': 'https://schema.org',
+    '@type': 'VideoObject',
+    '@id': `${pageUrl}#video`,
+    name: title,
+    description: summary,
+    thumbnailUrl: `${SITE_URL}${poster}`,
+    uploadDate: publishDate.toISOString().slice(0, 10),
+    duration: isoDuration(duration),
+    embedUrl: `https://www.youtube-nocookie.com/embed/${youtubeId}`,
+    contentUrl: `https://www.youtube.com/watch?v=${youtubeId}`,
+    inLanguage: 'de-CH',
+    ...(bodyKind === 'transcript' ? { transcript } : {}),
+    author: {
+        '@type': 'Person',
+        '@id': `${SITE_URL}/janine-aerni/#person`,
+        name: 'Janine Aerni',
+        url: `${SITE_URL}/janine-aerni/`
+    },
+    publisher: { '@id': `${SITE_URL}/#organization` },
+    mainEntityOfPage: pageUrl
+};
+---
+
+<BaseLayout
+    title={title}
+    description={summary}
+    image={{ src: poster, alt: title }}
+    canonical={pageUrl}
+    pageType="article"
+    schema="none"
+    breadcrumbTitle={title}
+>
+    <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+    <article class="mb-20">
+        <header class="mb-8 relative">
+            <a class="flex items-center absolute text-red-500 hover:text-red-700 -mt-8 text-sm font-bold" href="/medien/">
+                <ArrowLeft class="w-4 h-4 fill-current" />
+                <span>Alle Videos</span>
+            </a>
+            <h1 class="text-balance text-3xl leading-tight font-black sm:text-5xl sm:leading-tight">{title}</h1>
+            <p class="mt-4 text-sm opacity-70">
+                Video von Janine Aerni · <FormattedDate date={publishDate} /> · {formatDuration(duration)} Min.
+            </p>
+        </header>
+
+        <div class="mb-8 overflow-hidden rounded-lg">
+            <YouTube id={youtubeId} poster={poster} title={title} playlabel={`Video abspielen: ${title}`} />
+        </div>
+
+        <p class="mb-12 text-lg sm:text-xl">{summary}</p>
+
+        <section aria-labelledby="video-text">
+            {
+                bodyKind === 'transcript' ? (
+                    <>
+                        <h2 id="video-text" class="mb-2 text-xl font-black">Transkript</h2>
+                        <p class="mb-6 text-sm opacity-70">Aus dem Berndeutschen ins Hochdeutsche übertragen – sinngemäss, nicht wörtlich.</p>
+                    </>
+                ) : (
+                    <h2 id="video-text" class="sr-only">Zum Video</h2>
+                )
+            }
+            <div class="max-w-none prose prose-dante sm:prose-lg">
+                <Content />
+            </div>
+        </section>
+
+        <aside class="mt-14 flex flex-col gap-4 rounded-lg border border-gray-300 p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8">
+            <div>
+                <p class="mb-1 font-black text-lg">Möchtest du das in einer Sitzung angehen?</p>
+                {related && (
+                    <p class="text-sm">
+                        Mehr dazu: <a class="underline hover:text-red-600" href={related.href}>{related.text}</a>
+                    </p>
+                )}
+            </div>
+            <Button href="/termin/" class="shrink-0">Termin buchen</Button>
+        </aside>
+    </article>
+
+    {
+        others.length > 0 && (
+            <section aria-labelledby="weitere-videos" class="mb-12">
+                <h2 id="weitere-videos" class="mb-6 text-2xl font-black">Weitere Videos</h2>
+                <ul class="grid gap-6 sm:grid-cols-2">
+                    {others.map((v) => (
+                        <li class="flex">
+                            <MediaTeaser
+                                href={`/medien/${v.id}/`}
+                                image={posterPath(v.data.youtubeId, true)}
+                                title={v.data.title}
+                                badge={formatDuration(v.data.duration)}
+                                video
+                            />
+                        </li>
+                    ))}
+                </ul>
+                <p class="mt-8">
+                    <a class="font-bold text-red-600 hover:text-red-800" href="/medien/">Alle Medienberichte & Videos →</a>
+                </p>
+            </section>
+        )
+    }
+</BaseLayout>

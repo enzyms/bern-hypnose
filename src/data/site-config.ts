@@ -270,6 +270,11 @@ const siteConfig: SiteConfig = {
                     diamondPosition: 1,
                 },
                 {
+                    text: 'Medien & Videos',
+                    href: '/medien/',
+                    diamondPosition: 1,
+                },
+                {
                     text: 'Selbsthypnose-App',
                     href: '/app/',
                     diamondPosition: 2,
