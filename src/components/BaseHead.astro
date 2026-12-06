@@ -18,6 +18,8 @@ export type Props = {
     schema?: string;
     hidePickaboo?: boolean;
     noindex?: boolean;
+    /** Breadcrumb name for the current page when its slug doesn't read well (see BreadcrumbSchema). */
+    breadcrumbTitle?: string;
 };
 
 const { description = '', image = siteConfig.image, pageType = 'website' } = Astro.props;

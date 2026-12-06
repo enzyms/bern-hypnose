@@ -96,4 +96,23 @@ const podcast = defineCollection({
   })
 });
 
-export const collections = { blog, pages, faq, tags, podcast };
+// Janine's own YouTube videos (@BernHypnose). Each gets a watch page at /medien/<id>/
+// with the player and the transcript (the markdown body). Posters are self-hosted in
+// public/posters/videos/<youtubeId>.webp (+ -640.webp for the cards) so nothing loads
+// from YouTube until the visitor presses play.
+const videos = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/videos' }),
+  schema: z.object({
+    title: z.string(), // h1 + <title>, written for search, not the YouTube title
+    youtubeId: z.string().regex(/^[A-Za-z0-9_-]{11}$/),
+    publishDate: z.coerce.date(), // YouTube upload date
+    duration: z.number().int().positive(), // seconds
+    summary: z.string(), // meta description + card teaser
+    // Body is a transcript (default) or, for videos without speech, a plain text.
+    bodyKind: z.enum(['transcript', 'text']).default('transcript'),
+    related: z.object({ href: z.string().startsWith('/'), text: z.string() }).optional(),
+    draft: z.boolean().default(false),
+  })
+});
+
+export const collections = { blog, pages, faq, tags, podcast, videos };

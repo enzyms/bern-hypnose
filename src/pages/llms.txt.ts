@@ -12,6 +12,7 @@ export const GET: APIRoute = async () => {
     const staticPages = docs.filter((d) => d.collection === 'static');
     const faqs = docs.filter((d) => d.collection === 'faq');
     const blog = docs.filter((d) => d.collection === 'blog');
+    const videos = docs.filter((d) => d.collection === 'videos');
 
     const content = [
         '# Bern Hypnose – Janine Aerni',
@@ -32,6 +33,10 @@ export const GET: APIRoute = async () => {
         '## Häufige Fragen (FAQ)',
         '',
         ...faqs.map(line),
+        '',
+        '## Videos (mit Transkript)',
+        '',
+        ...videos.map(line),
         '',
         '## Blog',
         '',

@@ -1,0 +1,142 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import MediaTeaser from '../../components/MediaTeaser.astro';
+import ArrowLeft from '../../icons/ArrowLeft.astro';
+import {
+    MEDIEN_URL,
+    medienPage,
+    interview,
+    interviewPath,
+    pressArticles,
+    getPublishedVideos,
+    videoUrl,
+    posterPath,
+    formatDuration
+} from '../../data/medien';
+import { SITE_URL } from '../../utils/site-content';
+
+const videos = await getPublishedVideos();
+const person = {
+    '@type': 'Person',
+    '@id': `${SITE_URL}/janine-aerni/#person`,
+    name: 'Janine Aerni',
+    url: `${SITE_URL}/janine-aerni/`
+};
+
+const schema = {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    '@id': `${MEDIEN_URL}#page`,
+    url: MEDIEN_URL,
+    name: medienPage.seoTitle,
+    description: medienPage.description,
+    inLanguage: 'de-CH',
+    about: person,
+    publisher: { '@id': `${SITE_URL}/#organization` },
+    // Coverage about Janine published by others.
+    hasPart: [
+        {
+            '@type': 'VideoObject',
+            '@id': `${SITE_URL}${interviewPath}#video`,
+            name: interview.title,
+            url: `${SITE_URL}${interviewPath}`
+        },
+        ...pressArticles.map((a) => ({
+            '@type': 'Article',
+            headline: a.title,
+            url: a.url,
+            datePublished: a.publishDate.toISOString().slice(0, 10),
+            publisher: { '@type': 'Organization', name: a.publication },
+            about: { '@id': person['@id'] }
+        }))
+    ],
+    mainEntity: {
+        '@type': 'ItemList',
+        name: 'Videos von Janine Aerni',
+        itemListElement: videos.map((v, i) => ({
+            '@type': 'ListItem',
+            position: i + 1,
+            url: videoUrl(v.id),
+            name: v.data.title
+        }))
+    }
+};
+---
+
+<BaseLayout
+    title={medienPage.seoTitle}
+    description={medienPage.description}
+    canonical={MEDIEN_URL}
+    image={{ src: posterPath(interview.youtubeId), alt: interview.title }}
+    schema="none"
+>
+    <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+    <div>
+        <a class="flex items-center absolute text-red-500 hover:text-red-700 -mt-8 text-sm font-bold" href="/">
+            <ArrowLeft class="w-4 h-4 fill-current" />
+            <span>Home</span>
+        </a>
+        <h1 class="mb-6">{medienPage.title}</h1>
+        <p class="prose prose-lg mb-14">
+            Was andere über meine Arbeit erzählen – und kurze Videos, in denen ich dir zeige, wie Hypnosetherapie
+            funktioniert und wobei sie dich unterstützen kann.
+        </p>
+
+        <section aria-labelledby="in-den-medien" class="mb-20">
+            <h2 id="in-den-medien" class="mb-6 text-2xl font-black sm:text-3xl">In den Medien</h2>
+            <ul class="grid gap-6 sm:grid-cols-2">
+                <li class="flex">
+                    <MediaTeaser
+                        href={interviewPath}
+                        image={posterPath(interview.youtubeId, true)}
+                        title={interview.title}
+                        date={interview.publishDate}
+                        summary={interview.summary}
+                        cta="Interview ansehen"
+                        badge={formatDuration(interview.duration)}
+                        video
+                    />
+                </li>
+                {
+                    pressArticles.map((a) => (
+                        <li class="flex">
+                            <MediaTeaser
+                                href={a.url}
+                                image={a.image}
+                                title={a.title}
+                                date={a.publishDate}
+                                summary={a.summary}
+                                cta={`Auf ${a.publication} lesen`}
+                                credit={`Bild: ${a.publication}`}
+                            />
+                        </li>
+                    ))
+                }
+            </ul>
+        </section>
+
+        <section aria-labelledby="meine-videos">
+            <div class="mb-6 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
+                <h2 id="meine-videos" class="text-2xl font-black sm:text-3xl">Meine Videos</h2>
+                <a class="text-sm font-bold text-red-700 hover:text-red-900" href="https://www.youtube.com/@BernHypnose" rel="noopener" target="_blank">YouTube-Kanal @BernHypnose</a>
+            </div>
+            <p class="-mt-3 mb-8 opacity-80">Kurze Impulse von mir, jeweils mit Transkript zum Nachlesen.</p>
+            <ul class="grid gap-6 sm:grid-cols-2">
+                {
+                    videos.map((v) => (
+                        <li class="flex">
+                            <MediaTeaser
+                                href={`/medien/${v.id}/`}
+                                image={posterPath(v.data.youtubeId, true)}
+                                title={v.data.title}
+                                summary={v.data.summary}
+                                badge={formatDuration(v.data.duration)}
+                                video
+                            />
+                        </li>
+                    ))
+                }
+            </ul>
+        </section>
+    </div>
+</BaseLayout>

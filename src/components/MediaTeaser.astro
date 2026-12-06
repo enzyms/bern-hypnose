@@ -1,0 +1,88 @@
+---
+import FormattedDate from './FormattedDate.astro';
+
+/**
+ * The one teaser card of /medien/ (and related lists): interviews, press articles and videos.
+ * Image is always a strict 16:9 frame on top, so crops never depend on the text length.
+ * External links open in a new tab; the whole card is one click target.
+ */
+interface Props {
+    href: string;
+    image: string; // 16:9 webp (640×360)
+    title: string;
+    summary?: string;
+    kicker?: string; // e.g. "Video-Interview · Gabriel Palacios"
+    date?: Date;
+    cta?: string;
+    badge?: string; // overlay bottom-right, e.g. a duration
+    credit?: string; // image credit overlay, e.g. "Bild: Bärner Meitschi"
+    video?: boolean; // shows a play mark on the image
+    headingLevel?: 'h2' | 'h3';
+}
+
+const { href, image, title, summary, kicker, date, cta, badge, credit, video = false, headingLevel = 'h3' } = Astro.props;
+const external = /^https?:\/\//.test(href);
+const linkAttrs = external ? { rel: 'noopener', target: '_blank' } : {};
+const Heading = headingLevel;
+---
+
+<article
+    class="media-teaser group relative flex w-full flex-col overflow-hidden rounded-2xl border border-black/10 bg-white/35 transition duration-300 hover:-translate-y-0.5 hover:border-red-600/30 hover:shadow-[0_18px_40px_-20px_rgba(80,20,60,0.45)] dark:border-white/15 dark:bg-white/5"
+>
+    <div class="relative aspect-video overflow-hidden bg-black/10">
+        <img
+            class="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+            src={image}
+            alt=""
+            width="640"
+            height="360"
+            loading="lazy"
+            decoding="async"
+        />
+        {
+            video && (
+                // Corner, not centre: the centre is usually Janine's face.
+                <span
+                    class="absolute bottom-2.5 left-2.5 flex h-9 w-9 items-center justify-center rounded-full bg-white/90 text-red-600 shadow-md transition duration-300 group-hover:scale-110 group-hover:bg-red-600 group-hover:text-white"
+                    aria-hidden="true"
+                >
+                    <svg class="ml-0.5 h-3.5 w-3.5" viewBox="0 0 20 20" fill="currentColor"><path d="M5 3.5v13l11-6.5z" /></svg>
+                </span>
+            )
+        }
+        {
+            badge && (
+                <span class="absolute bottom-2.5 right-2.5 rounded-md bg-black/75 px-1.5 py-0.5 text-xs font-bold tabular-nums text-white">
+                    {badge}
+                </span>
+            )
+        }
+        {credit && <span class="absolute bottom-2.5 left-2.5 rounded-md bg-black/55 px-1.5 py-0.5 text-[0.7rem] text-white/90">{credit}</span>}
+    </div>
+    <div class="flex flex-1 flex-col p-5 sm:p-6">
+        {kicker && <p class="mb-2 text-xs font-bold uppercase tracking-[0.08em] text-red-700 dark:text-red-400">{kicker}</p>}
+        <Heading class="text-pretty text-lg leading-snug font-black sm:text-xl">
+            {/* The title link covers the whole card (::before), so the card is one click target.
+                ::before + !static because global.css gives external links an ::after icon and position: relative. */}
+            <a class="!static before:absolute before:inset-0 before:content-[''] focus-visible:outline-none group-hover:text-red-700" href={href} {...linkAttrs}>{title}</a>
+        </Heading>
+        {date && <p class="mt-1.5 text-sm opacity-65"><FormattedDate date={date} /></p>}
+        {summary && <p class="mt-3 text-[0.95rem] leading-relaxed opacity-85">{summary}</p>}
+        {
+            cta && (
+                <span class="mt-auto inline-flex items-center gap-1 pt-5 text-sm font-bold text-red-700 dark:text-red-400" aria-hidden="true">
+                    {cta}
+                    <span class="transition-transform duration-300 group-hover:translate-x-1">→</span>
+                </span>
+            )
+        }
+    </div>
+</article>
+
+<style>
+    /* Keyboard focus: ring around the whole card, not just the title text. */
+    .media-teaser:has(a:focus-visible) {
+        outline: 2px solid rgb(220 38 38);
+        outline-offset: 3px;
+    }
+</style>

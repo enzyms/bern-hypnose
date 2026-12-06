@@ -1,0 +1,57 @@
+---
+/**
+ * Clickable chapter list for a lite-youtube player on the same page.
+ * Clicking a chapter starts (or jumps) the player at that time, without leaving the site.
+ */
+import { formatDuration } from '../data/medien';
+
+interface Props {
+    youtubeId: string;
+    chapters: { t: number; label: string }[];
+}
+
+const { youtubeId, chapters } = Astro.props;
+---
+
+<ol class="video-chapters not-prose flex flex-col divide-y divide-gray-300/60" data-video={youtubeId}>
+    {
+        chapters.map((c) => (
+            <li>
+                <a
+                    class="flex gap-4 py-2 hover:text-red-600"
+                    href={`https://www.youtube.com/watch?v=${youtubeId}&t=${c.t}s`}
+                    data-start={c.t}
+                >
+                    <span class="tabular-nums text-sm opacity-60 pt-0.5 w-12 shrink-0">{formatDuration(c.t)}</span>
+                    <span>{c.label}</span>
+                </a>
+            </li>
+        ))
+    }
+</ol>
+
+<script>
+    function seek(player: HTMLElement & { activate?: () => Promise<void> }, start: number) {
+        const iframe = player.querySelector('iframe');
+        if (iframe) {
+            const url = new URL(iframe.src);
+            url.searchParams.set('start', String(start));
+            url.searchParams.set('autoplay', '1');
+            iframe.src = url.toString();
+        } else {
+            player.setAttribute('params', `start=${start}`);
+            player.activate?.();
+        }
+        player.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    document.addEventListener('click', (event) => {
+        const link = (event.target as HTMLElement).closest<HTMLAnchorElement>('.video-chapters a[data-start]');
+        if (!link) return;
+        const id = link.closest<HTMLElement>('.video-chapters')?.dataset.video;
+        const player = document.querySelector<HTMLElement>(`lite-youtube[videoid="${id}"]`);
+        if (!player) return; // no player on the page: follow the YouTube link
+        event.preventDefault();
+        seek(player, Number(link.dataset.start));
+    });
+</script>
