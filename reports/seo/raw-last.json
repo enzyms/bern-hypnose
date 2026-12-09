@@ -27,118 +27,6 @@
       ],
       "stats": {
         "timeframes": {
-          "2026-10-31": {
-            "performance_index": 73.38037671170432,
-            "visibility_index": 8.441480944913739,
-            "performance_total": 54843,
-            "estimated_visits": 484,
-            "rank_distribution": {
-              "1": 7,
-              "3": 5,
-              "10": 8,
-              "20": 2,
-              "100": 4,
-              "rest": 10
-            },
-            "keywords_with_history": 36,
-            "keywords_eligible": 36
-          },
-          "2026-11-01": {
-            "performance_index": 73.33296865598162,
-            "visibility_index": 8.19418569432614,
-            "performance_total": 54843,
-            "estimated_visits": 484,
-            "rank_distribution": {
-              "1": 6,
-              "3": 6,
-              "10": 6,
-              "20": 4,
-              "100": 4,
-              "rest": 10
-            },
-            "keywords_with_history": 36,
-            "keywords_eligible": 36
-          },
-          "2026-11-02": {
-            "performance_index": 73.33296865598162,
-            "visibility_index": 8.19418569432614,
-            "performance_total": 54843,
-            "estimated_visits": 484,
-            "rank_distribution": {
-              "1": 6,
-              "3": 6,
-              "10": 6,
-              "20": 4,
-              "100": 4,
-              "rest": 10
-            },
-            "keywords_with_history": 36,
-            "keywords_eligible": 36
-          },
-          "2026-11-03": {
-            "performance_index": 73.33296865598162,
-            "visibility_index": 8.19418569432614,
-            "performance_total": 54843,
-            "estimated_visits": 484,
-            "rank_distribution": {
-              "1": 6,
-              "3": 6,
-              "10": 6,
-              "20": 4,
-              "100": 4,
-              "rest": 10
-            },
-            "keywords_with_history": 36,
-            "keywords_eligible": 36
-          },
-          "2026-11-04": {
-            "performance_index": 73.33296865598162,
-            "visibility_index": 8.19418569432614,
-            "performance_total": 54843,
-            "estimated_visits": 484,
-            "rank_distribution": {
-              "1": 6,
-              "3": 6,
-              "10": 6,
-              "20": 4,
-              "100": 4,
-              "rest": 10
-            },
-            "keywords_with_history": 36,
-            "keywords_eligible": 36
-          },
-          "2026-11-05": {
-            "performance_index": 73.33296865598162,
-            "visibility_index": 8.19418569432614,
-            "performance_total": 54843,
-            "estimated_visits": 484,
-            "rank_distribution": {
-              "1": 6,
-              "3": 6,
-              "10": 6,
-              "20": 4,
-              "100": 4,
-              "rest": 10
-            },
-            "keywords_with_history": 36,
-            "keywords_eligible": 36
-          },
-          "2026-11-06": {
-            "performance_index": 73.33296865598162,
-            "visibility_index": 8.19418569432614,
-            "performance_total": 54843,
-            "estimated_visits": 484,
-            "rank_distribution": {
-              "1": 6,
-              "3": 6,
-              "10": 6,
-              "20": 4,
-              "100": 4,
-              "rest": 10
-            },
-            "keywords_with_history": 36,
-            "keywords_eligible": 36
-          },
           "2026-11-07": {
             "performance_index": 73.33296865598162,
             "visibility_index": 8.19418569432614,
@@ -508,6 +396,118 @@
             "keywords_eligible": 36
           },
           "2026-11-30": {
+            "performance_index": 62.45646664113925,
+            "visibility_index": 6.7309933962301525,
+            "performance_total": 54843,
+            "estimated_visits": 318,
+            "rank_distribution": {
+              "1": 4,
+              "3": 7,
+              "10": 7,
+              "20": 7,
+              "100": 3,
+              "rest": 8
+            },
+            "keywords_with_history": 36,
+            "keywords_eligible": 36
+          },
+          "2026-12-01": {
+            "performance_index": 62.45646664113925,
+            "visibility_index": 6.7309933962301525,
+            "performance_total": 54843,
+            "estimated_visits": 318,
+            "rank_distribution": {
+              "1": 4,
+              "3": 7,
+              "10": 7,
+              "20": 7,
+              "100": 3,
+              "rest": 8
+            },
+            "keywords_with_history": 36,
+            "keywords_eligible": 36
+          },
+          "2026-12-02": {
+            "performance_index": 62.45646664113925,
+            "visibility_index": 6.7309933962301525,
+            "performance_total": 54843,
+            "estimated_visits": 318,
+            "rank_distribution": {
+              "1": 4,
+              "3": 7,
+              "10": 7,
+              "20": 7,
+              "100": 3,
+              "rest": 8
+            },
+            "keywords_with_history": 36,
+            "keywords_eligible": 36
+          },
+          "2026-12-03": {
+            "performance_index": 62.45646664113925,
+            "visibility_index": 6.7309933962301525,
+            "performance_total": 54843,
+            "estimated_visits": 318,
+            "rank_distribution": {
+              "1": 4,
+              "3": 7,
+              "10": 7,
+              "20": 7,
+              "100": 3,
+              "rest": 8
+            },
+            "keywords_with_history": 36,
+            "keywords_eligible": 36
+          },
+          "2026-12-04": {
+            "performance_index": 62.45646664113925,
+            "visibility_index": 6.7309933962301525,
+            "performance_total": 54843,
+            "estimated_visits": 318,
+            "rank_distribution": {
+              "1": 4,
+              "3": 7,
+              "10": 7,
+              "20": 7,
+              "100": 3,
+              "rest": 8
+            },
+            "keywords_with_history": 36,
+            "keywords_eligible": 36
+          },
+          "2026-12-05": {
+            "performance_index": 62.45646664113925,
+            "visibility_index": 6.7309933962301525,
+            "performance_total": 54843,
+            "estimated_visits": 318,
+            "rank_distribution": {
+              "1": 4,
+              "3": 7,
+              "10": 7,
+              "20": 7,
+              "100": 3,
+              "rest": 8
+            },
+            "keywords_with_history": 36,
+            "keywords_eligible": 36
+          },
+          "2026-12-06": {
+            "performance_index": 62.45646664113925,
+            "visibility_index": 6.7309933962301525,
+            "performance_total": 54843,
+            "estimated_visits": 318,
+            "rank_distribution": {
+              "1": 4,
+              "3": 7,
+              "10": 7,
+              "20": 7,
+              "100": 3,
+              "rest": 8
+            },
+            "keywords_with_history": 36,
+            "keywords_eligible": 36
+          },
+          "2026-12-07": {
             "performance_index": 62.45646664113925,
             "visibility_index": 6.7309933962301525,
             "performance_total": 54843,
@@ -553,118 +553,6 @@
       ],
       "stats": {
         "timeframes": {
-          "2026-10-31": {
-            "performance_index": 89.84486391011045,
-            "visibility_index": 13.913764136500362,
-            "performance_total": 46991,
-            "estimated_visits": 392,
-            "rank_distribution": {
-              "1": 12,
-              "3": 9,
-              "10": 4,
-              "20": 0,
-              "100": 0,
-              "rest": 1
-            },
-            "keywords_with_history": 26,
-            "keywords_eligible": 26
-          },
-          "2026-11-01": {
-            "performance_index": 87.87852993126344,
-            "visibility_index": 14.352026520934956,
-            "performance_total": 46991,
-            "estimated_visits": 384,
-            "rank_distribution": {
-              "1": 11,
-              "3": 11,
-              "10": 3,
-              "20": 0,
-              "100": 0,
-              "rest": 1
-            },
-            "keywords_with_history": 26,
-            "keywords_eligible": 26
-          },
-          "2026-11-02": {
-            "performance_index": 87.87852993126344,
-            "visibility_index": 14.352026520934956,
-            "performance_total": 46991,
-            "estimated_visits": 384,
-            "rank_distribution": {
-              "1": 11,
-              "3": 11,
-              "10": 3,
-              "20": 0,
-              "100": 0,
-              "rest": 1
-            },
-            "keywords_with_history": 26,
-            "keywords_eligible": 26
-          },
-          "2026-11-03": {
-            "performance_index": 87.87852993126344,
-            "visibility_index": 14.352026520934956,
-            "performance_total": 46991,
-            "estimated_visits": 384,
-            "rank_distribution": {
-              "1": 11,
-              "3": 11,
-              "10": 3,
-              "20": 0,
-              "100": 0,
-              "rest": 1
-            },
-            "keywords_with_history": 26,
-            "keywords_eligible": 26
-          },
-          "2026-11-04": {
-            "performance_index": 87.87852993126344,
-            "visibility_index": 14.352026520934956,
-            "performance_total": 46991,
-            "estimated_visits": 384,
-            "rank_distribution": {
-              "1": 11,
-              "3": 11,
-              "10": 3,
-              "20": 0,
-              "100": 0,
-              "rest": 1
-            },
-            "keywords_with_history": 26,
-            "keywords_eligible": 26
-          },
-          "2026-11-05": {
-            "performance_index": 87.87852993126344,
-            "visibility_index": 14.352026520934956,
-            "performance_total": 46991,
-            "estimated_visits": 384,
-            "rank_distribution": {
-              "1": 11,
-              "3": 11,
-              "10": 3,
-              "20": 0,
-              "100": 0,
-              "rest": 1
-            },
-            "keywords_with_history": 26,
-            "keywords_eligible": 26
-          },
-          "2026-11-06": {
-            "performance_index": 87.87852993126344,
-            "visibility_index": 14.352026520934956,
-            "performance_total": 46991,
-            "estimated_visits": 384,
-            "rank_distribution": {
-              "1": 11,
-              "3": 11,
-              "10": 3,
-              "20": 0,
-              "100": 0,
-              "rest": 1
-            },
-            "keywords_with_history": 26,
-            "keywords_eligible": 26
-          },
           "2026-11-07": {
             "performance_index": 87.87852993126344,
             "visibility_index": 14.352026520934956,
@@ -1034,6 +922,118 @@
             "keywords_eligible": 26
           },
           "2026-11-30": {
+            "performance_index": 84.44382966951119,
+            "visibility_index": 13.495443915142447,
+            "performance_total": 46991,
+            "estimated_visits": 362,
+            "rank_distribution": {
+              "1": 10,
+              "3": 11,
+              "10": 4,
+              "20": 0,
+              "100": 1,
+              "rest": 0
+            },
+            "keywords_with_history": 26,
+            "keywords_eligible": 26
+          },
+          "2026-12-01": {
+            "performance_index": 84.44382966951119,
+            "visibility_index": 13.495443915142447,
+            "performance_total": 46991,
+            "estimated_visits": 362,
+            "rank_distribution": {
+              "1": 10,
+              "3": 11,
+              "10": 4,
+              "20": 0,
+              "100": 1,
+              "rest": 0
+            },
+            "keywords_with_history": 26,
+            "keywords_eligible": 26
+          },
+          "2026-12-02": {
+            "performance_index": 84.44382966951119,
+            "visibility_index": 13.495443915142447,
+            "performance_total": 46991,
+            "estimated_visits": 362,
+            "rank_distribution": {
+              "1": 10,
+              "3": 11,
+              "10": 4,
+              "20": 0,
+              "100": 1,
+              "rest": 0
+            },
+            "keywords_with_history": 26,
+            "keywords_eligible": 26
+          },
+          "2026-12-03": {
+            "performance_index": 84.44382966951119,
+            "visibility_index": 13.495443915142447,
+            "performance_total": 46991,
+            "estimated_visits": 362,
+            "rank_distribution": {
+              "1": 10,
+              "3": 11,
+              "10": 4,
+              "20": 0,
+              "100": 1,
+              "rest": 0
+            },
+            "keywords_with_history": 26,
+            "keywords_eligible": 26
+          },
+          "2026-12-04": {
+            "performance_index": 84.44382966951119,
+            "visibility_index": 13.495443915142447,
+            "performance_total": 46991,
+            "estimated_visits": 362,
+            "rank_distribution": {
+              "1": 10,
+              "3": 11,
+              "10": 4,
+              "20": 0,
+              "100": 1,
+              "rest": 0
+            },
+            "keywords_with_history": 26,
+            "keywords_eligible": 26
+          },
+          "2026-12-05": {
+            "performance_index": 84.44382966951119,
+            "visibility_index": 13.495443915142447,
+            "performance_total": 46991,
+            "estimated_visits": 362,
+            "rank_distribution": {
+              "1": 10,
+              "3": 11,
+              "10": 4,
+              "20": 0,
+              "100": 1,
+              "rest": 0
+            },
+            "keywords_with_history": 26,
+            "keywords_eligible": 26
+          },
+          "2026-12-06": {
+            "performance_index": 84.44382966951119,
+            "visibility_index": 13.495443915142447,
+            "performance_total": 46991,
+            "estimated_visits": 362,
+            "rank_distribution": {
+              "1": 10,
+              "3": 11,
+              "10": 4,
+              "20": 0,
+              "100": 1,
+              "rest": 0
+            },
+            "keywords_with_history": 26,
+            "keywords_eligible": 26
+          },
+          "2026-12-07": {
             "performance_index": 84.44382966951119,
             "visibility_index": 13.495443915142447,
             "performance_total": 46991,
@@ -1123,7 +1123,7 @@
         "tags": [],
         "created_at": 1763021096,
         "is_deleted": false,
-        "last_checked_at": 1796000689,
+        "last_checked_at": 1796605779,
         "rank_check_pending": false
       },
       {
@@ -1134,7 +1134,7 @@
         "tags": [],
         "created_at": 1763021096,
         "is_deleted": false,
-        "last_checked_at": 1796000689,
+        "last_checked_at": 1796605779,
         "rank_check_pending": false
       },
       {
@@ -1145,7 +1145,7 @@
         "tags": [],
         "created_at": 1763021096,
         "is_deleted": false,
-        "last_checked_at": 1796000689,
+        "last_checked_at": 1796605779,
         "rank_check_pending": false
       },
       {
@@ -1156,7 +1156,7 @@
         "tags": [],
         "created_at": 1763021096,
         "is_deleted": false,
-        "last_checked_at": 1796000689,
+        "last_checked_at": 1796605779,
         "rank_check_pending": false
       },
       {
@@ -1167,7 +1167,7 @@
         "tags": [],
         "created_at": 1763021096,
         "is_deleted": false,
-        "last_checked_at": 1796000689,
+        "last_checked_at": 1796605779,
         "rank_check_pending": false
       },
       {
@@ -1178,7 +1178,7 @@
         "tags": [],
         "created_at": 1763021096,
         "is_deleted": false,
-        "last_checked_at": 1796000689,
+        "last_checked_at": 1796605779,
         "rank_check_pending": false
       },
       {
@@ -1189,7 +1189,7 @@
         "tags": [],
         "created_at": 1784802200,
         "is_deleted": false,
-        "last_checked_at": 1795996813,
+        "last_checked_at": 1796601755,
         "rank_check_pending": false
       },
       {
@@ -1200,7 +1200,7 @@
         "tags": [],
         "created_at": 1784802200,
         "is_deleted": false,
-        "last_checked_at": 1795996813,
+        "last_checked_at": 1796601755,
         "rank_check_pending": false
       },
       {
@@ -1211,7 +1211,7 @@
         "tags": [],
         "created_at": 1784802200,
         "is_deleted": false,
-        "last_checked_at": 1795996813,
+        "last_checked_at": 1796601755,
         "rank_check_pending": false
       },
       {
@@ -1222,7 +1222,7 @@
         "tags": [],
         "created_at": 1784802200,
         "is_deleted": false,
-        "last_checked_at": 1795996813,
+        "last_checked_at": 1796601755,
         "rank_check_pending": false
       },
       {
@@ -1233,7 +1233,7 @@
         "tags": [],
         "created_at": 1784802200,
         "is_deleted": false,
-        "last_checked_at": 1795996813,
+        "last_checked_at": 1796601755,
         "rank_check_pending": false
       },
       {
@@ -1244,7 +1244,7 @@
         "tags": [],
         "created_at": 1784802200,
         "is_deleted": false,
-        "last_checked_at": 1795996813,
+        "last_checked_at": 1796601755,
         "rank_check_pending": false
       },
       {
@@ -1255,7 +1255,7 @@
         "tags": [],
         "created_at": 1784802200,
         "is_deleted": false,
-        "last_checked_at": 1796000689,
+        "last_checked_at": 1796605763,
         "rank_check_pending": false
       },
       {
@@ -1266,7 +1266,7 @@
         "tags": [],
         "created_at": 1784802200,
         "is_deleted": false,
-        "last_checked_at": 1796000689,
+        "last_checked_at": 1796605763,
         "rank_check_pending": false
       },
       {
@@ -1277,7 +1277,7 @@
         "tags": [],
         "created_at": 1784802200,
         "is_deleted": false,
-        "last_checked_at": 1796000689,
+        "last_checked_at": 1796605763,
         "rank_check_pending": false
       },
       {
@@ -1288,7 +1288,7 @@
         "tags": [],
         "created_at": 1784802200,
         "is_deleted": false,
-        "last_checked_at": 1796000689,
+        "last_checked_at": 1796605763,
         "rank_check_pending": false
       },
       {
@@ -1299,7 +1299,7 @@
         "tags": [],
         "created_at": 1784802200,
         "is_deleted": false,
-        "last_checked_at": 1796000689,
+        "last_checked_at": 1796605763,
         "rank_check_pending": false
       },
       {
@@ -1310,7 +1310,7 @@
         "tags": [],
         "created_at": 1784802200,
         "is_deleted": false,
-        "last_checked_at": 1796000689,
+        "last_checked_at": 1796605763,
         "rank_check_pending": false
       },
       {
@@ -1321,7 +1321,7 @@
         "tags": [],
         "created_at": 1784802200,
         "is_deleted": false,
-        "last_checked_at": 1796003948,
+        "last_checked_at": 1796608767,
         "rank_check_pending": false
       },
       {
@@ -1332,7 +1332,7 @@
         "tags": [],
         "created_at": 1784802200,
         "is_deleted": false,
-        "last_checked_at": 1796003948,
+        "last_checked_at": 1796608767,
         "rank_check_pending": false
       },
       {
@@ -1343,7 +1343,7 @@
         "tags": [],
         "created_at": 1784802200,
         "is_deleted": false,
-        "last_checked_at": 1796003948,
+        "last_checked_at": 1796608767,
         "rank_check_pending": false
       },
       {
@@ -1354,7 +1354,7 @@
         "tags": [],
         "created_at": 1784802200,
         "is_deleted": false,
-        "last_checked_at": 1796003948,
+        "last_checked_at": 1796608767,
         "rank_check_pending": false
       },
       {
@@ -1365,7 +1365,7 @@
         "tags": [],
         "created_at": 1784802200,
         "is_deleted": false,
-        "last_checked_at": 1796003948,
+        "last_checked_at": 1796608767,
         "rank_check_pending": false
       },
       {
@@ -1376,7 +1376,7 @@
         "tags": [],
         "created_at": 1784802200,
         "is_deleted": false,
-        "last_checked_at": 1796003948,
+        "last_checked_at": 1796608767,
         "rank_check_pending": false
       },
       {
@@ -1387,7 +1387,7 @@
         "tags": [],
         "created_at": 1784802200,
         "is_deleted": false,
-        "last_checked_at": 1796010739,
+        "last_checked_at": 1796615451,
         "rank_check_pending": false
       },
       {
@@ -1398,7 +1398,7 @@
         "tags": [],
         "created_at": 1784802200,
         "is_deleted": false,
-        "last_checked_at": 1796010739,
+        "last_checked_at": 1796615451,
         "rank_check_pending": false
       },
       {
@@ -1409,7 +1409,7 @@
         "tags": [],
         "created_at": 1784802200,
         "is_deleted": false,
-        "last_checked_at": 1796010739,
+        "last_checked_at": 1796615451,
         "rank_check_pending": false
       },
       {
@@ -1420,7 +1420,7 @@
         "tags": [],
         "created_at": 1784802200,
         "is_deleted": false,
-        "last_checked_at": 1796010739,
+        "last_checked_at": 1796615451,
         "rank_check_pending": false
       },
       {
@@ -1431,7 +1431,7 @@
         "tags": [],
         "created_at": 1784802200,
         "is_deleted": false,
-        "last_checked_at": 1796010739,
+        "last_checked_at": 1796615451,
         "rank_check_pending": false
       },
       {
@@ -1442,7 +1442,7 @@
         "tags": [],
         "created_at": 1784802200,
         "is_deleted": false,
-        "last_checked_at": 1796010739,
+        "last_checked_at": 1796615451,
         "rank_check_pending": false
       },
       {
@@ -1453,7 +1453,7 @@
         "tags": [],
         "created_at": 1784802200,
         "is_deleted": false,
-        "last_checked_at": 1796014114,
+        "last_checked_at": 1796618453,
         "rank_check_pending": false
       },
       {
@@ -1464,7 +1464,7 @@
         "tags": [],
         "created_at": 1784802200,
         "is_deleted": false,
-        "last_checked_at": 1796014114,
+        "last_checked_at": 1796618453,
         "rank_check_pending": false
       },
       {
@@ -1475,7 +1475,7 @@
         "tags": [],
         "created_at": 1784802200,
         "is_deleted": false,
-        "last_checked_at": 1796014114,
+        "last_checked_at": 1796618453,
         "rank_check_pending": false
       },
       {
@@ -1486,7 +1486,7 @@
         "tags": [],
         "created_at": 1784802200,
         "is_deleted": false,
-        "last_checked_at": 1796014114,
+        "last_checked_at": 1796618453,
         "rank_check_pending": false
       },
       {
@@ -1497,7 +1497,7 @@
         "tags": [],
         "created_at": 1784802200,
         "is_deleted": false,
-        "last_checked_at": 1796014114,
+        "last_checked_at": 1796618453,
         "rank_check_pending": false
       },
       {
@@ -1508,131 +1508,19 @@
         "tags": [],
         "created_at": 1784802200,
         "is_deleted": false,
-        "last_checked_at": 1796014114,
+        "last_checked_at": 1796618453,
         "rank_check_pending": false
       }
     ]
   },
   "stats": {
     "history_dates": [
-      "2026-11-20",
-      "2026-11-10",
-      "2026-10-31"
+      "2026-11-27",
+      "2026-11-17",
+      "2026-11-07"
     ],
     "stats": {
       "timeframes": {
-        "2026-10-31": {
-          "performance_index": 73.38037671170432,
-          "visibility_index": 8.441480944913739,
-          "performance_total": 54843,
-          "estimated_visits": 484,
-          "rank_distribution": {
-            "1": 7,
-            "3": 5,
-            "10": 8,
-            "20": 2,
-            "100": 4,
-            "rest": 10
-          },
-          "keywords_with_history": 36,
-          "keywords_eligible": 36
-        },
-        "2026-11-01": {
-          "performance_index": 73.33296865598162,
-          "visibility_index": 8.19418569432614,
-          "performance_total": 54843,
-          "estimated_visits": 484,
-          "rank_distribution": {
-            "1": 6,
-            "3": 6,
-            "10": 6,
-            "20": 4,
-            "100": 4,
-            "rest": 10
-          },
-          "keywords_with_history": 36,
-          "keywords_eligible": 36
-        },
-        "2026-11-02": {
-          "performance_index": 73.33296865598162,
-          "visibility_index": 8.19418569432614,
-          "performance_total": 54843,
-          "estimated_visits": 484,
-          "rank_distribution": {
-            "1": 6,
-            "3": 6,
-            "10": 6,
-            "20": 4,
-            "100": 4,
-            "rest": 10
-          },
-          "keywords_with_history": 36,
-          "keywords_eligible": 36
-        },
-        "2026-11-03": {
-          "performance_index": 73.33296865598162,
-          "visibility_index": 8.19418569432614,
-          "performance_total": 54843,
-          "estimated_visits": 484,
-          "rank_distribution": {
-            "1": 6,
-            "3": 6,
-            "10": 6,
-            "20": 4,
-            "100": 4,
-            "rest": 10
-          },
-          "keywords_with_history": 36,
-          "keywords_eligible": 36
-        },
-        "2026-11-04": {
-          "performance_index": 73.33296865598162,
-          "visibility_index": 8.19418569432614,
-          "performance_total": 54843,
-          "estimated_visits": 484,
-          "rank_distribution": {
-            "1": 6,
-            "3": 6,
-            "10": 6,
-            "20": 4,
-            "100": 4,
-            "rest": 10
-          },
-          "keywords_with_history": 36,
-          "keywords_eligible": 36
-        },
-        "2026-11-05": {
-          "performance_index": 73.33296865598162,
-          "visibility_index": 8.19418569432614,
-          "performance_total": 54843,
-          "estimated_visits": 484,
-          "rank_distribution": {
-            "1": 6,
-            "3": 6,
-            "10": 6,
-            "20": 4,
-            "100": 4,
-            "rest": 10
-          },
-          "keywords_with_history": 36,
-          "keywords_eligible": 36
-        },
-        "2026-11-06": {
-          "performance_index": 73.33296865598162,
-          "visibility_index": 8.19418569432614,
-          "performance_total": 54843,
-          "estimated_visits": 484,
-          "rank_distribution": {
-            "1": 6,
-            "3": 6,
-            "10": 6,
-            "20": 4,
-            "100": 4,
-            "rest": 10
-          },
-          "keywords_with_history": 36,
-          "keywords_eligible": 36
-        },
         "2026-11-07": {
           "performance_index": 73.33296865598162,
           "visibility_index": 8.19418569432614,
@@ -2016,6 +1904,118 @@
           },
           "keywords_with_history": 36,
           "keywords_eligible": 36
+        },
+        "2026-12-01": {
+          "performance_index": 62.45646664113925,
+          "visibility_index": 6.7309933962301525,
+          "performance_total": 54843,
+          "estimated_visits": 318,
+          "rank_distribution": {
+            "1": 4,
+            "3": 7,
+            "10": 7,
+            "20": 7,
+            "100": 3,
+            "rest": 8
+          },
+          "keywords_with_history": 36,
+          "keywords_eligible": 36
+        },
+        "2026-12-02": {
+          "performance_index": 62.45646664113925,
+          "visibility_index": 6.7309933962301525,
+          "performance_total": 54843,
+          "estimated_visits": 318,
+          "rank_distribution": {
+            "1": 4,
+            "3": 7,
+            "10": 7,
+            "20": 7,
+            "100": 3,
+            "rest": 8
+          },
+          "keywords_with_history": 36,
+          "keywords_eligible": 36
+        },
+        "2026-12-03": {
+          "performance_index": 62.45646664113925,
+          "visibility_index": 6.7309933962301525,
+          "performance_total": 54843,
+          "estimated_visits": 318,
+          "rank_distribution": {
+            "1": 4,
+            "3": 7,
+            "10": 7,
+            "20": 7,
+            "100": 3,
+            "rest": 8
+          },
+          "keywords_with_history": 36,
+          "keywords_eligible": 36
+        },
+        "2026-12-04": {
+          "performance_index": 62.45646664113925,
+          "visibility_index": 6.7309933962301525,
+          "performance_total": 54843,
+          "estimated_visits": 318,
+          "rank_distribution": {
+            "1": 4,
+            "3": 7,
+            "10": 7,
+            "20": 7,
+            "100": 3,
+            "rest": 8
+          },
+          "keywords_with_history": 36,
+          "keywords_eligible": 36
+        },
+        "2026-12-05": {
+          "performance_index": 62.45646664113925,
+          "visibility_index": 6.7309933962301525,
+          "performance_total": 54843,
+          "estimated_visits": 318,
+          "rank_distribution": {
+            "1": 4,
+            "3": 7,
+            "10": 7,
+            "20": 7,
+            "100": 3,
+            "rest": 8
+          },
+          "keywords_with_history": 36,
+          "keywords_eligible": 36
+        },
+        "2026-12-06": {
+          "performance_index": 62.45646664113925,
+          "visibility_index": 6.7309933962301525,
+          "performance_total": 54843,
+          "estimated_visits": 318,
+          "rank_distribution": {
+            "1": 4,
+            "3": 7,
+            "10": 7,
+            "20": 7,
+            "100": 3,
+            "rest": 8
+          },
+          "keywords_with_history": 36,
+          "keywords_eligible": 36
+        },
+        "2026-12-07": {
+          "performance_index": 62.45646664113925,
+          "visibility_index": 6.7309933962301525,
+          "performance_total": 54843,
+          "estimated_visits": 318,
+          "rank_distribution": {
+            "1": 4,
+            "3": 7,
+            "10": 7,
+            "20": 7,
+            "100": 3,
+            "rest": 8
+          },
+          "keywords_with_history": 36,
+          "keywords_eligible": 36
         }
       },
       "top_up": [],
@@ -2030,7 +2030,7 @@
         "visual_metrics": {
           "status": "above",
           "serp_coverage": 11.259805643367288,
-          "serp_coverage_change": 0.17,
+          "serp_coverage_change": 0,
           "above_the_fold": -452,
           "above_the_fold_change": -148,
           "from_top_edge": 316,
@@ -2050,10 +2050,10 @@
         "estimated_visits": 82,
         "rank": {
           "last": 2,
-          "avg": 1.7,
+          "avg": 2,
           "best": 1
         },
-        "last_checked_at": 1796000689,
+        "last_checked_at": 1796605779,
         "last_crawled_at": "2026-11-08",
         "rank_check_pending": false,
         "estimated_visits_change": 82,
@@ -2065,7 +2065,7 @@
           1
         ],
         "is_empty_main_array": false,
-        "nearest_before_day": "2026-10-31"
+        "nearest_before_day": "2026-11-07"
       },
       {
         "_id": "69159132598016b4d9930e1e",
@@ -2075,11 +2075,11 @@
         "visual_metrics": {
           "status": "above",
           "serp_coverage": 11.004691612312621,
-          "serp_coverage_change": 0.16,
+          "serp_coverage_change": 0.13,
           "above_the_fold": -276,
-          "above_the_fold_change": -174,
+          "above_the_fold_change": -176,
           "from_top_edge": 492,
-          "from_top_edge_change": -174
+          "from_top_edge_change": -176
         },
         "serp_features": [],
         "map_pack": {
@@ -2095,10 +2095,10 @@
         "estimated_visits": 11,
         "rank": {
           "last": 3,
-          "avg": 2.7,
+          "avg": 3,
           "best": 2
         },
-        "last_checked_at": 1796000689,
+        "last_checked_at": 1796605779,
         "last_crawled_at": "2026-11-08",
         "rank_check_pending": false,
         "estimated_visits_change": 11,
@@ -2110,7 +2110,7 @@
           2
         ],
         "is_empty_main_array": false,
-        "nearest_before_day": "2026-10-31"
+        "nearest_before_day": "2026-11-07"
       },
       {
         "_id": "69159132598016b4d9930e1f",
@@ -2120,11 +2120,11 @@
         "visual_metrics": {
           "status": "above",
           "serp_coverage": 15.160272380003322,
-          "serp_coverage_change": -3.91,
+          "serp_coverage_change": -0.21,
           "above_the_fold": -600,
-          "above_the_fold_change": -6,
+          "above_the_fold_change": 0,
           "from_top_edge": 168,
-          "from_top_edge_change": -6
+          "from_top_edge_change": 0
         },
         "serp_features": [],
         "map_pack": {
@@ -2143,7 +2143,7 @@
           "avg": 1,
           "best": 1
         },
-        "last_checked_at": 1796000689,
+        "last_checked_at": 1796605779,
         "last_crawled_at": "2026-11-08",
         "rank_check_pending": false,
         "estimated_visits_change": 196,
@@ -2155,7 +2155,7 @@
           1
         ],
         "is_empty_main_array": false,
-        "nearest_before_day": "2026-10-31"
+        "nearest_before_day": "2026-11-07"
       },
       {
         "_id": "69159132598016b4d9930e20",
@@ -2185,10 +2185,10 @@
         "estimated_visits": 7,
         "rank": {
           "last": 4,
-          "avg": 3.7,
+          "avg": 4,
           "best": 3
         },
-        "last_checked_at": 1796000689,
+        "last_checked_at": 1796605779,
         "last_crawled_at": "2026-11-08",
         "rank_check_pending": false,
         "estimated_visits_change": 7,
@@ -2200,7 +2200,7 @@
           3
         ],
         "is_empty_main_array": false,
-        "nearest_before_day": "2026-10-31"
+        "nearest_before_day": "2026-11-07"
       },
       {
         "_id": "69159132598016b4d9930e21",
@@ -2209,11 +2209,11 @@
         "visual_metrics": {
           "status": "above",
           "serp_coverage": 11.165679786369441,
-          "serp_coverage_change": 0.26,
+          "serp_coverage_change": 0.64,
           "above_the_fold": -600,
-          "above_the_fold_change": 0,
+          "above_the_fold_change": -6,
           "from_top_edge": 168,
-          "from_top_edge_change": 0
+          "from_top_edge_change": -6
         },
         "serp_features": [],
         "map_pack": {
@@ -2232,7 +2232,7 @@
           "avg": 1,
           "best": 1
         },
-        "last_checked_at": 1796000689,
+        "last_checked_at": 1796605779,
         "last_crawled_at": "2026-11-08",
         "rank_check_pending": false,
         "estimated_visits_change": null,
@@ -2244,7 +2244,7 @@
           1
         ],
         "is_empty_main_array": false,
-        "nearest_before_day": "2026-10-31"
+        "nearest_before_day": "2026-11-07"
       },
       {
         "_id": "69159132598016b4d9930e22",
@@ -2274,10 +2274,10 @@
         "estimated_visits": 15,
         "rank": {
           "last": 3,
-          "avg": 2.5,
+          "avg": 2.9,
           "best": 1
         },
-        "last_checked_at": 1796000689,
+        "last_checked_at": 1796605779,
         "last_crawled_at": "2026-11-08",
         "rank_check_pending": false,
         "estimated_visits_change": 15,
@@ -2289,7 +2289,7 @@
           1
         ],
         "is_empty_main_array": false,
-        "nearest_before_day": "2026-10-31"
+        "nearest_before_day": "2026-11-07"
       },
       {
         "_id": "6a61eb9af74ae1de82cfe6de",
@@ -2299,11 +2299,11 @@
         "visual_metrics": {
           "status": "above",
           "serp_coverage": 13.129206664459891,
-          "serp_coverage_change": -1.32,
+          "serp_coverage_change": -1.7,
           "above_the_fold": -424,
-          "above_the_fold_change": -12,
+          "above_the_fold_change": 0,
           "from_top_edge": 344,
-          "from_top_edge_change": -12
+          "from_top_edge_change": 0
         },
         "serp_features": [],
         "map_pack": {
@@ -2322,7 +2322,7 @@
           "avg": 2,
           "best": 2
         },
-        "last_checked_at": 1795996813,
+        "last_checked_at": 1796601755,
         "last_crawled_at": "2026-11-08",
         "rank_check_pending": false,
         "estimated_visits_change": 1,
@@ -2334,11 +2334,11 @@
           2
         ],
         "is_empty_main_array": false,
-        "nearest_before_day": "2026-10-31"
+        "nearest_before_day": "2026-11-07"
       },
       {
         "_id": "6a61eb9af74ae1de82cfe6df",
-        "rank_change": 1,
+        "rank_change": 0,
         "search_volume": 10,
         "is_more_url": false,
         "visual_metrics": {
@@ -2346,9 +2346,9 @@
           "serp_coverage": 13.025725232621784,
           "serp_coverage_change": 0.59,
           "above_the_fold": 460,
-          "above_the_fold_change": -220,
+          "above_the_fold_change": -44,
           "from_top_edge": 1228,
-          "from_top_edge_change": -220
+          "from_top_edge_change": -44
         },
         "serp_features": [],
         "map_pack": {
@@ -2365,21 +2365,21 @@
         "rank": {
           "last": 7,
           "avg": 7,
-          "best": 6
+          "best": 7
         },
-        "last_checked_at": 1795996813,
+        "last_checked_at": 1796601755,
         "last_crawled_at": "2026-11-08",
         "rank_check_pending": false,
         "estimated_visits_change": 0,
         "estimated_visits_total_change": 0,
-        "performanceIndexChange": -0.07111208358404901,
+        "performanceIndexChange": 0,
         "rank_history": [
           7,
           7,
-          6
+          7
         ],
         "is_empty_main_array": false,
-        "nearest_before_day": "2026-10-31"
+        "nearest_before_day": "2026-11-07"
       },
       {
         "_id": "6a61eb9af74ae1de82cfe6e0",
@@ -2412,7 +2412,7 @@
           "avg": 101,
           "best": -1
         },
-        "last_checked_at": 1795996813,
+        "last_checked_at": 1796601755,
         "last_crawled_at": "2026-11-08",
         "rank_check_pending": false,
         "estimated_visits_change": 0,
@@ -2424,7 +2424,7 @@
           -1
         ],
         "is_empty_main_array": true,
-        "nearest_before_day": "2026-10-31"
+        "nearest_before_day": "2026-11-07"
       },
       {
         "_id": "6a61eb9af74ae1de82cfe6e1",
@@ -2433,11 +2433,11 @@
         "visual_metrics": {
           "status": "above",
           "serp_coverage": 11.465188364329995,
-          "serp_coverage_change": 0.21,
+          "serp_coverage_change": -0.04,
           "above_the_fold": -276,
-          "above_the_fold_change": 4,
+          "above_the_fold_change": 0,
           "from_top_edge": 492,
-          "from_top_edge_change": 4
+          "from_top_edge_change": 0
         },
         "serp_features": [],
         "map_pack": {
@@ -2456,7 +2456,7 @@
           "avg": 3,
           "best": 3
         },
-        "last_checked_at": 1795996813,
+        "last_checked_at": 1796601755,
         "last_crawled_at": "2026-11-08",
         "rank_check_pending": false,
         "estimated_visits_change": null,
@@ -2468,21 +2468,21 @@
           3
         ],
         "is_empty_main_array": false,
-        "nearest_before_day": "2026-10-31"
+        "nearest_before_day": "2026-11-07"
       },
       {
         "_id": "6a61eb9af74ae1de82cfe6e2",
-        "rank_change": 0,
+        "rank_change": -1,
         "search_volume": 10,
         "is_more_url": false,
         "visual_metrics": {
           "status": "below",
           "serp_coverage": 14.14022578728461,
-          "serp_coverage_change": 0,
+          "serp_coverage_change": -0.21,
           "above_the_fold": 520,
-          "above_the_fold_change": 0,
+          "above_the_fold_change": 148,
           "from_top_edge": 1288,
-          "from_top_edge_change": 0
+          "from_top_edge_change": 148
         },
         "serp_features": [],
         "map_pack": {
@@ -2498,22 +2498,22 @@
         "estimated_visits": 0,
         "rank": {
           "last": 8,
-          "avg": 8.2,
+          "avg": 8,
           "best": 8
         },
-        "last_checked_at": 1795996813,
+        "last_checked_at": 1796601755,
         "last_crawled_at": "2026-11-08",
         "rank_check_pending": false,
         "estimated_visits_change": 0,
         "estimated_visits_total_change": 0,
-        "performanceIndexChange": 0,
+        "performanceIndexChange": 0.03099757489561111,
         "rank_history": [
           8,
           8,
-          8
+          9
         ],
         "is_empty_main_array": false,
-        "nearest_before_day": "2026-10-31"
+        "nearest_before_day": "2026-11-07"
       },
       {
         "_id": "6a61eb9af74ae1de82cfe6e3",
@@ -2523,7 +2523,7 @@
         "visual_metrics": {
           "status": "above",
           "serp_coverage": 15.274431057563586,
-          "serp_coverage_change": 0.22,
+          "serp_coverage_change": 0.81,
           "above_the_fold": -600,
           "above_the_fold_change": 0,
           "from_top_edge": 168,
@@ -2546,7 +2546,7 @@
           "avg": 1,
           "best": 1
         },
-        "last_checked_at": 1795996813,
+        "last_checked_at": 1796601755,
         "last_crawled_at": "2026-11-08",
         "rank_check_pending": false,
         "estimated_visits_change": 3,
@@ -2558,21 +2558,21 @@
           1
         ],
         "is_empty_main_array": false,
-        "nearest_before_day": "2026-10-31"
+        "nearest_before_day": "2026-11-07"
       },
       {
         "_id": "6a61eb9af74ae1de82cfe6e4",
-        "rank_change": -1,
+        "rank_change": 0,
         "search_volume": 40,
         "is_more_url": false,
         "visual_metrics": {
           "status": "above",
           "serp_coverage": 13.234345456567679,
-          "serp_coverage_change": 0.15,
+          "serp_coverage_change": 0.91,
           "above_the_fold": -254,
-          "above_the_fold_change": 154,
+          "above_the_fold_change": -22,
           "from_top_edge": 514,
-          "from_top_edge_change": 154
+          "from_top_edge_change": -22
         },
         "serp_features": [],
         "map_pack": {
@@ -2591,19 +2591,19 @@
           "avg": 43,
           "best": 43
         },
-        "last_checked_at": 1796000689,
+        "last_checked_at": 1796605763,
         "last_crawled_at": "2026-11-08",
         "rank_check_pending": false,
         "estimated_visits_change": 0,
         "estimated_visits_total_change": 0,
-        "performanceIndexChange": 0.0036467735171307187,
+        "performanceIndexChange": 0,
         "rank_history": [
           43,
           43,
-          44
+          43
         ],
         "is_empty_main_array": false,
-        "nearest_before_day": "2026-10-31"
+        "nearest_before_day": "2026-11-07"
       },
       {
         "_id": "6a61eb9af74ae1de82cfe6e5",
@@ -2636,7 +2636,7 @@
           "avg": 101,
           "best": -1
         },
-        "last_checked_at": 1796000689,
+        "last_checked_at": 1796605763,
         "last_crawled_at": "2026-11-08",
         "rank_check_pending": false,
         "estimated_visits_change": 0,
@@ -2648,7 +2648,7 @@
           -1
         ],
         "is_empty_main_array": true,
-        "nearest_before_day": "2026-10-31"
+        "nearest_before_day": "2026-11-07"
       },
       {
         "_id": "6a61eb9af74ae1de82cfe6e6",
@@ -2680,7 +2680,7 @@
           "avg": 101,
           "best": -1
         },
-        "last_checked_at": 1796000689,
+        "last_checked_at": 1796605763,
         "last_crawled_at": "2026-11-08",
         "rank_check_pending": false,
         "estimated_visits_change": 0,
@@ -2692,21 +2692,21 @@
           -1
         ],
         "is_empty_main_array": true,
-        "nearest_before_day": "2026-10-31"
+        "nearest_before_day": "2026-11-07"
       },
       {
         "_id": "6a61eb9af74ae1de82cfe6e7",
-        "rank_change": 3,
+        "rank_change": -88,
         "search_volume": 10,
         "is_more_url": false,
         "visual_metrics": {
           "status": "above",
           "serp_coverage": 10.548426017330263,
-          "serp_coverage_change": 3,
+          "serp_coverage_change": -10.55,
           "above_the_fold": -204,
-          "above_the_fold_change": 1102,
+          "above_the_fold_change": null,
           "from_top_edge": 564,
-          "from_top_edge_change": 1102
+          "from_top_edge_change": null
         },
         "serp_features": [],
         "map_pack": {
@@ -2722,22 +2722,22 @@
         "estimated_visits": 0,
         "rank": {
           "last": 13,
-          "avg": 32.8,
-          "best": 10
+          "avg": 15.8,
+          "best": 13
         },
-        "last_checked_at": 1796000689,
+        "last_checked_at": 1796605763,
         "last_crawled_at": "2026-11-08",
         "rank_check_pending": false,
         "estimated_visits_change": 0,
         "estimated_visits_total_change": 0,
-        "performanceIndexChange": -0.012763707309957514,
+        "performanceIndexChange": 0.0893459511697026,
         "rank_history": [
           13,
           13,
-          10
+          -1
         ],
         "is_empty_main_array": false,
-        "nearest_before_day": "2026-10-31"
+        "nearest_before_day": "2026-11-07"
       },
       {
         "_id": "6a61eb9af74ae1de82cfe6e8",
@@ -2770,7 +2770,7 @@
           "avg": 101,
           "best": -1
         },
-        "last_checked_at": 1796000689,
+        "last_checked_at": 1796605763,
         "last_crawled_at": "2026-11-08",
         "rank_check_pending": false,
         "estimated_visits_change": 0,
@@ -2782,21 +2782,21 @@
           -1
         ],
         "is_empty_main_array": true,
-        "nearest_before_day": "2026-10-31"
+        "nearest_before_day": "2026-11-07"
       },
       {
         "_id": "6a61eb9af74ae1de82cfe6e9",
-        "rank_change": -1,
+        "rank_change": -3,
         "search_volume": 10,
         "is_more_url": false,
         "visual_metrics": {
           "status": "below",
           "serp_coverage": 11.465188364329995,
-          "serp_coverage_change": 0.17,
+          "serp_coverage_change": -0.17,
           "above_the_fold": 190,
-          "above_the_fold_change": 148,
+          "above_the_fold_change": 528,
           "from_top_edge": 958,
-          "from_top_edge_change": 148
+          "from_top_edge_change": 528
         },
         "serp_features": [],
         "map_pack": {
@@ -2812,35 +2812,35 @@
         "estimated_visits": 0,
         "rank": {
           "last": 6,
-          "avg": 6.7,
+          "avg": 6.1,
           "best": 6
         },
-        "last_checked_at": 1796000689,
+        "last_checked_at": 1796605763,
         "last_crawled_at": "2026-11-08",
         "rank_check_pending": false,
         "estimated_visits_change": 0,
         "estimated_visits_total_change": 0,
-        "performanceIndexChange": 0.07111208358404901,
+        "performanceIndexChange": 0.15316448771949018,
         "rank_history": [
           6,
           6,
-          7
+          9
         ],
         "is_empty_main_array": false,
-        "nearest_before_day": "2026-10-31"
+        "nearest_before_day": "2026-11-07"
       },
       {
         "_id": "6a61eb9af74ae1de82cfe6ea",
-        "rank_change": 1,
+        "rank_change": -1,
         "is_more_url": false,
         "visual_metrics": {
           "status": "above",
           "serp_coverage": 11.331448097089666,
-          "serp_coverage_change": 0.45,
+          "serp_coverage_change": 0.27,
           "above_the_fold": -452,
-          "above_the_fold_change": -148,
+          "above_the_fold_change": 148,
           "from_top_edge": 316,
-          "from_top_edge_change": -148
+          "from_top_edge_change": 148
         },
         "serp_features": [],
         "map_pack": {
@@ -2856,22 +2856,22 @@
         "estimated_visits": null,
         "rank": {
           "last": 2,
-          "avg": 2.2,
-          "best": 1
+          "avg": 2,
+          "best": 2
         },
-        "last_checked_at": 1796003948,
+        "last_checked_at": 1796608767,
         "last_crawled_at": "2026-11-08",
         "rank_check_pending": false,
         "estimated_visits_change": null,
         "estimated_visits_total_change": 0,
-        "performanceIndexChange": -0.040114508688437904,
+        "performanceIndexChange": 0.03099757489561111,
         "rank_history": [
           2,
           2,
-          1
+          3
         ],
         "is_empty_main_array": false,
-        "nearest_before_day": "2026-10-31"
+        "nearest_before_day": "2026-11-07"
       },
       {
         "_id": "6a61eb9af74ae1de82cfe6eb",
@@ -2904,7 +2904,7 @@
           "avg": 1,
           "best": 1
         },
-        "last_checked_at": 1796003948,
+        "last_checked_at": 1796608767,
         "last_crawled_at": "2026-11-08",
         "rank_check_pending": false,
         "estimated_visits_change": 3,
@@ -2916,7 +2916,7 @@
           1
         ],
         "is_empty_main_array": false,
-        "nearest_before_day": "2026-10-31"
+        "nearest_before_day": "2026-11-07"
       },
       {
         "_id": "6a61eb9af74ae1de82cfe6ec",
@@ -2949,7 +2949,7 @@
           "avg": 101,
           "best": -1
         },
-        "last_checked_at": 1796003948,
+        "last_checked_at": 1796608767,
         "last_crawled_at": "2026-11-08",
         "rank_check_pending": false,
         "estimated_visits_change": 0,
@@ -2961,7 +2961,7 @@
           -1
         ],
         "is_empty_main_array": true,
-        "nearest_before_day": "2026-10-31"
+        "nearest_before_day": "2026-11-07"
       },
       {
         "_id": "6a61eb9af74ae1de82cfe6ed",
@@ -2991,10 +2991,10 @@
         "estimated_visits": 0,
         "rank": {
           "last": 13,
-          "avg": 35.7,
+          "avg": 15.8,
           "best": 13
         },
-        "last_checked_at": 1796003948,
+        "last_checked_at": 1796608767,
         "last_crawled_at": "2026-11-08",
         "rank_check_pending": false,
         "estimated_visits_change": 0,
@@ -3006,21 +3006,21 @@
           -1
         ],
         "is_empty_main_array": false,
-        "nearest_before_day": "2026-10-31"
+        "nearest_before_day": "2026-11-07"
       },
       {
         "_id": "6a61eb9af74ae1de82cfe6ee",
-        "rank_change": -4,
+        "rank_change": -6,
         "search_volume": 10,
         "is_more_url": false,
         "visual_metrics": {
           "status": "above",
           "serp_coverage": 10.782598946070188,
-          "serp_coverage_change": 0.48,
+          "serp_coverage_change": -0.03,
           "above_the_fold": -606,
-          "above_the_fold_change": 654,
+          "above_the_fold_change": 1058,
           "from_top_edge": 162,
-          "from_top_edge_change": 654
+          "from_top_edge_change": 1058
         },
         "serp_features": [],
         "map_pack": {
@@ -3036,36 +3036,36 @@
         "estimated_visits": 0,
         "rank": {
           "last": 11,
-          "avg": 12.5,
+          "avg": 11.2,
           "best": 11
         },
-        "last_checked_at": 1796003948,
+        "last_checked_at": 1796608767,
         "last_crawled_at": "2026-11-08",
         "rank_check_pending": false,
         "estimated_visits_change": 0,
         "estimated_visits_total_change": 0,
-        "performanceIndexChange": 0.0036467735171307187,
+        "performanceIndexChange": 0.005470160275696078,
         "rank_history": [
           11,
           11,
-          15
+          17
         ],
         "is_empty_main_array": false,
-        "nearest_before_day": "2026-10-31"
+        "nearest_before_day": "2026-11-07"
       },
       {
         "_id": "6a61eb9af74ae1de82cfe6ef",
-        "rank_change": -3,
+        "rank_change": -1,
         "search_volume": 10,
         "is_more_url": false,
         "visual_metrics": {
           "status": "below",
           "serp_coverage": 11.331448097089666,
-          "serp_coverage_change": 0.52,
+          "serp_coverage_change": -0.17,
           "above_the_fold": 860,
-          "above_the_fold_change": -1160,
+          "above_the_fold_change": -1460,
           "from_top_edge": 1628,
-          "from_top_edge_change": -1160
+          "from_top_edge_change": -1460
         },
         "serp_features": [],
         "map_pack": {
@@ -3081,22 +3081,22 @@
         "estimated_visits": 0,
         "rank": {
           "last": 20,
-          "avg": 20.3,
+          "avg": 20,
           "best": 20
         },
-        "last_checked_at": 1796003948,
+        "last_checked_at": 1796608767,
         "last_crawled_at": "2026-11-08",
         "rank_check_pending": false,
         "estimated_visits_change": 0,
         "estimated_visits_total_change": 0,
-        "performanceIndexChange": 0.0036467735171307187,
+        "performanceIndexChange": 0.0018233867585653594,
         "rank_history": [
           20,
           20,
-          23
+          21
         ],
         "is_empty_main_array": false,
-        "nearest_before_day": "2026-10-31"
+        "nearest_before_day": "2026-11-07"
       },
       {
         "_id": "6a61eb9af74ae1de82cfe6f0",
@@ -3129,7 +3129,7 @@
           "avg": 101,
           "best": -1
         },
-        "last_checked_at": 1796010739,
+        "last_checked_at": 1796615451,
         "last_crawled_at": "2026-11-08",
         "rank_check_pending": false,
         "estimated_visits_change": 0,
@@ -3141,7 +3141,7 @@
           -1
         ],
         "is_empty_main_array": true,
-        "nearest_before_day": "2026-10-31"
+        "nearest_before_day": "2026-11-07"
       },
       {
         "_id": "6a61eb9af74ae1de82cfe6f1",
@@ -3173,7 +3173,7 @@
           "avg": 101,
           "best": -1
         },
-        "last_checked_at": 1796010739,
+        "last_checked_at": 1796615451,
         "last_crawled_at": "2026-11-08",
         "rank_check_pending": false,
         "estimated_visits_change": 0,
@@ -3185,21 +3185,21 @@
           -1
         ],
         "is_empty_main_array": true,
-        "nearest_before_day": "2026-10-31"
+        "nearest_before_day": "2026-11-07"
       },
       {
         "_id": "6a61eb9af74ae1de82cfe6f2",
-        "rank_change": 6,
+        "rank_change": 8,
         "search_volume": 10,
         "is_more_url": false,
         "visual_metrics": {
           "status": "below",
           "serp_coverage": 10.97079625827059,
-          "serp_coverage_change": 2.76,
+          "serp_coverage_change": 2.96,
           "above_the_fold": 224,
-          "above_the_fold_change": 648,
+          "above_the_fold_change": 296,
           "from_top_edge": 992,
-          "from_top_edge_change": 648
+          "from_top_edge_change": 296
         },
         "serp_features": [],
         "map_pack": {
@@ -3215,36 +3215,36 @@
         "estimated_visits": 0,
         "rank": {
           "last": 46,
-          "avg": 44,
+          "avg": 45.7,
           "best": 38
         },
-        "last_checked_at": 1796010739,
+        "last_checked_at": 1796615451,
         "last_crawled_at": "2026-11-08",
         "rank_check_pending": false,
         "estimated_visits_change": 0,
         "estimated_visits_total_change": 0,
-        "performanceIndexChange": -0.0072935470342614375,
+        "performanceIndexChange": -0.009116933792826796,
         "rank_history": [
           46,
           46,
-          40
+          38
         ],
         "is_empty_main_array": false,
-        "nearest_before_day": "2026-10-31"
+        "nearest_before_day": "2026-11-07"
       },
       {
         "_id": "6a61eb9af74ae1de82cfe6f3",
-        "rank_change": -2,
+        "rank_change": 0,
         "search_volume": 10,
         "is_more_url": false,
         "visual_metrics": {
           "status": "above",
           "serp_coverage": 13.931623931623932,
-          "serp_coverage_change": -0.2,
+          "serp_coverage_change": 0,
           "above_the_fold": -156,
-          "above_the_fold_change": 380,
+          "above_the_fold_change": 0,
           "from_top_edge": 612,
-          "from_top_edge_change": 380
+          "from_top_edge_change": 0
         },
         "serp_features": [],
         "map_pack": {
@@ -3260,22 +3260,22 @@
         "estimated_visits": 0,
         "rank": {
           "last": 4,
-          "avg": 4.1,
+          "avg": 4,
           "best": 4
         },
-        "last_checked_at": 1796010739,
+        "last_checked_at": 1796615451,
         "last_crawled_at": "2026-11-08",
         "rank_check_pending": false,
         "estimated_visits_change": 0,
         "estimated_visits_total_change": 0,
-        "performanceIndexChange": 0.1841620626151013,
+        "performanceIndexChange": 0,
         "rank_history": [
           4,
           4,
-          6
+          4
         ],
         "is_empty_main_array": false,
-        "nearest_before_day": "2026-10-31"
+        "nearest_before_day": "2026-11-07"
       },
       {
         "_id": "6a61eb9af74ae1de82cfe6f4",
@@ -3308,7 +3308,7 @@
           "avg": 101,
           "best": -1
         },
-        "last_checked_at": 1796010739,
+        "last_checked_at": 1796615451,
         "last_crawled_at": "2026-11-08",
         "rank_check_pending": false,
         "estimated_visits_change": 0,
@@ -3320,11 +3320,11 @@
           -1
         ],
         "is_empty_main_array": true,
-        "nearest_before_day": "2026-10-31"
+        "nearest_before_day": "2026-11-07"
       },
       {
         "_id": "6a61eb9af74ae1de82cfe6f5",
-        "rank_change": 0,
+        "rank_change": 1,
         "search_volume": 10,
         "is_more_url": false,
         "visual_metrics": {
@@ -3332,9 +3332,9 @@
           "serp_coverage": 12.774020397208801,
           "serp_coverage_change": 0.57,
           "above_the_fold": 522,
-          "above_the_fold_change": -94,
+          "above_the_fold_change": -270,
           "from_top_edge": 1290,
-          "from_top_edge_change": -94
+          "from_top_edge_change": -270
         },
         "serp_features": [],
         "map_pack": {
@@ -3350,36 +3350,36 @@
         "estimated_visits": 0,
         "rank": {
           "last": 7,
-          "avg": 6.8,
+          "avg": 7,
           "best": 6
         },
-        "last_checked_at": 1796010739,
+        "last_checked_at": 1796615451,
         "last_crawled_at": "2026-11-08",
         "rank_check_pending": false,
         "estimated_visits_change": 0,
         "estimated_visits_total_change": 0,
-        "performanceIndexChange": 0,
+        "performanceIndexChange": -0.07111208358404901,
         "rank_history": [
           7,
           7,
-          7
+          6
         ],
         "is_empty_main_array": false,
-        "nearest_before_day": "2026-10-31"
+        "nearest_before_day": "2026-11-07"
       },
       {
         "_id": "6a61eb9af74ae1de82cfe6f6",
-        "rank_change": -88,
+        "rank_change": 1,
         "search_volume": 10,
         "is_more_url": false,
         "visual_metrics": {
           "status": "above",
           "serp_coverage": 11.130787037037038,
-          "serp_coverage_change": -11.13,
+          "serp_coverage_change": 0.16,
           "above_the_fold": -254,
-          "above_the_fold_change": null,
+          "above_the_fold_change": -176,
           "from_top_edge": 514,
-          "from_top_edge_change": null
+          "from_top_edge_change": -176
         },
         "serp_features": [],
         "map_pack": {
@@ -3395,22 +3395,22 @@
         "estimated_visits": 0,
         "rank": {
           "last": 13,
-          "avg": 15.6,
+          "avg": 13,
           "best": 12
         },
-        "last_checked_at": 1796014114,
+        "last_checked_at": 1796618453,
         "last_crawled_at": "2026-11-08",
         "rank_check_pending": false,
         "estimated_visits_change": 0,
         "estimated_visits_total_change": 0,
-        "performanceIndexChange": 0.0893459511697026,
+        "performanceIndexChange": 0,
         "rank_history": [
           13,
           13,
-          -1
+          12
         ],
         "is_empty_main_array": false,
-        "nearest_before_day": "2026-10-31"
+        "nearest_before_day": "2026-11-07"
       },
       {
         "_id": "6a61eb9af74ae1de82cfe6f7",
@@ -3440,10 +3440,10 @@
         "estimated_visits": 0,
         "rank": {
           "last": 8,
-          "avg": 8.3,
+          "avg": 8,
           "best": 8
         },
-        "last_checked_at": 1796014114,
+        "last_checked_at": 1796618453,
         "last_crawled_at": "2026-11-08",
         "rank_check_pending": false,
         "estimated_visits_change": 0,
@@ -3455,7 +3455,7 @@
           9
         ],
         "is_empty_main_array": false,
-        "nearest_before_day": "2026-10-31"
+        "nearest_before_day": "2026-11-07"
       },
       {
         "_id": "6a61eb9af74ae1de82cfe6f8",
@@ -3487,7 +3487,7 @@
           "avg": 3,
           "best": 3
         },
-        "last_checked_at": 1796014114,
+        "last_checked_at": 1796618453,
         "last_crawled_at": "2026-11-08",
         "rank_check_pending": false,
         "estimated_visits_change": null,
@@ -3499,20 +3499,20 @@
           3
         ],
         "is_empty_main_array": false,
-        "nearest_before_day": "2026-10-31"
+        "nearest_before_day": "2026-11-07"
       },
       {
         "_id": "6a61eb9af74ae1de82cfe6f9",
-        "rank_change": 4,
+        "rank_change": -1,
         "is_more_url": false,
         "visual_metrics": {
           "status": "below",
           "serp_coverage": 13.341181746832603,
-          "serp_coverage_change": -2.25,
+          "serp_coverage_change": -2.49,
           "above_the_fold": 358,
-          "above_the_fold_change": -634,
+          "above_the_fold_change": 190,
           "from_top_edge": 1126,
-          "from_top_edge_change": -634
+          "from_top_edge_change": 190
         },
         "serp_features": [],
         "map_pack": {
@@ -3528,35 +3528,35 @@
         "estimated_visits": null,
         "rank": {
           "last": 17,
-          "avg": 17.1,
-          "best": 13
+          "avg": 17,
+          "best": 17
         },
-        "last_checked_at": 1796014114,
+        "last_checked_at": 1796618453,
         "last_crawled_at": "2026-11-08",
         "rank_check_pending": false,
         "estimated_visits_change": null,
         "estimated_visits_total_change": 0,
-        "performanceIndexChange": -0.0018233867585653594,
+        "performanceIndexChange": 0,
         "rank_history": [
           17,
           17,
-          13
+          18
         ],
         "is_empty_main_array": false,
-        "nearest_before_day": "2026-10-31"
+        "nearest_before_day": "2026-11-07"
       },
       {
         "_id": "6a61eb9af74ae1de82cfe6fa",
-        "rank_change": 6,
+        "rank_change": -3,
         "is_more_url": false,
         "visual_metrics": {
           "status": "above",
           "serp_coverage": 13.532355282611169,
-          "serp_coverage_change": -2.24,
+          "serp_coverage_change": -2.44,
           "above_the_fold": -452,
-          "above_the_fold_change": 670,
+          "above_the_fold_change": 472,
           "from_top_edge": 316,
-          "from_top_edge_change": 670
+          "from_top_edge_change": 472
         },
         "serp_features": [],
         "map_pack": {
@@ -3572,35 +3572,35 @@
         "estimated_visits": null,
         "rank": {
           "last": 12,
-          "avg": 12.5,
-          "best": 6
+          "avg": 12.1,
+          "best": 12
         },
-        "last_checked_at": 1796014114,
+        "last_checked_at": 1796618453,
         "last_crawled_at": "2026-11-08",
         "rank_check_pending": false,
         "estimated_visits_change": null,
         "estimated_visits_total_change": 0,
-        "performanceIndexChange": -0.036467735171307185,
+        "performanceIndexChange": 0,
         "rank_history": [
           12,
           12,
-          6
+          15
         ],
         "is_empty_main_array": false,
-        "nearest_before_day": "2026-10-31"
+        "nearest_before_day": "2026-11-07"
       },
       {
         "_id": "6a61eb9af74ae1de82cfe6fb",
-        "rank_change": -3,
+        "rank_change": -4,
         "is_more_url": false,
         "visual_metrics": {
           "status": "above",
           "serp_coverage": 13.729087342794507,
           "serp_coverage_change": -2.63,
           "above_the_fold": -424,
-          "above_the_fold_change": 528,
+          "above_the_fold_change": 648,
           "from_top_edge": 344,
-          "from_top_edge_change": 528
+          "from_top_edge_change": 648
         },
         "serp_features": [],
         "map_pack": {
@@ -3616,22 +3616,22 @@
         "estimated_visits": null,
         "rank": {
           "last": 22,
-          "avg": 23,
+          "avg": 22.1,
           "best": 22
         },
-        "last_checked_at": 1796014114,
+        "last_checked_at": 1796618453,
         "last_crawled_at": "2026-11-08",
         "rank_check_pending": false,
         "estimated_visits_change": null,
         "estimated_visits_total_change": 0,
-        "performanceIndexChange": 0,
+        "performanceIndexChange": 0.0018233867585653594,
         "rank_history": [
           22,
           22,
-          25
+          26
         ],
         "is_empty_main_array": false,
-        "nearest_before_day": "2026-10-31"
+        "nearest_before_day": "2026-11-07"
       }
     ],
     "annotations": []
@@ -3702,7 +3702,8 @@
           "2026-11-03",
           "2026-11-10",
           "2026-11-17",
-          "2026-11-24"
+          "2026-11-24",
+          "2026-12-01"
         ],
         "startedDates": [
           "2025-10-01",
@@ -3827,7 +3828,8 @@
           "2026-11-03",
           "2026-11-10",
           "2026-11-17",
-          "2026-11-24"
+          "2026-11-24",
+          "2026-12-01"
         ]
       }
     ]
@@ -3861,34 +3863,34 @@
     "isCompleted": true,
     "hasPendingChanges": false,
     "dateRange": {
-      "from": "2026-10-27",
-      "to": "2026-11-24"
+      "from": "2026-11-03",
+      "to": "2026-12-01"
     },
     "filters": {
       "models": null
     },
     "metrics": {
       "score": {
-        "value": 32.65,
-        "change": -11.1
+        "value": 40.86,
+        "change": 10.1
       },
       "visibility": {
-        "value": 30,
-        "change": -16.3
+        "value": 37.41,
+        "change": 6.3
       },
       "position": {
-        "value": 3.74,
-        "change": -2.5
+        "value": 4.2,
+        "change": -0.3
       },
       "bestPerforming": {
         "modelId": 6,
-        "currentValue": 87.2,
-        "change": 0
+        "currentValue": 74,
+        "change": -6.4
       },
       "bestVisibility": {
         "modelId": 6,
-        "currentValue": 90,
-        "change": 0
+        "currentValue": 70,
+        "change": -10
       },
       "mostCited": {
         "modelId": 1,
@@ -3897,12 +3899,6 @@
       }
     },
     "timeSeries": [
-      {
-        "date": "2026-10-27",
-        "score": 43.73,
-        "visibility": 46.3,
-        "position": 6.21
-      },
       {
         "date": "2026-11-03",
         "score": 30.74,
@@ -3926,109 +3922,154 @@
         "score": 32.65,
         "visibility": 30,
         "position": 3.74
+      },
+      {
+        "date": "2026-12-01",
+        "score": 40.86,
+        "visibility": 37.41,
+        "position": 4.2
       }
     ],
     "rankings": {
       "brands": [
         {
-          "avgScore": 32.65,
-          "avgVisibility": 30,
-          "avgPosition": 3.74,
-          "frequency": 11,
+          "avgScore": 40.86,
+          "avgVisibility": 37.41,
+          "avgPosition": 4.2,
+          "frequency": 13,
           "isMatch": true,
           "brandVariations": null,
           "brand": "Bern Hypnose",
           "rank": 1,
           "rankChange": 0,
-          "scoreChange": -11.1,
-          "visibilityChange": -16.3,
-          "positionChange": -2.5,
-          "frequencyChange": -5,
+          "scoreChange": 10.1,
+          "visibilityChange": 6.3,
+          "positionChange": -0.3,
+          "frequencyChange": -1,
           "timeSeries": [
             {
-              "date": "2026-10-27",
-              "score": 43.73,
-              "visibility": 46.3,
-              "position": 6.21,
+              "date": "2026-11-03",
+              "score": 30.74,
+              "visibility": 31.11,
+              "position": 4.52,
               "rank": 1
             },
             {
-              "date": "2026-11-24",
-              "score": 32.65,
-              "visibility": 30,
-              "position": 3.74,
+              "date": "2026-12-01",
+              "score": 40.86,
+              "visibility": 37.41,
+              "position": 4.2,
               "rank": 1
             }
           ]
         },
         {
-          "avgScore": 23.8,
-          "avgVisibility": 22,
-          "avgPosition": 2.81,
-          "frequency": 8,
+          "avgScore": 17.68,
+          "avgVisibility": 16,
+          "avgPosition": 2,
+          "frequency": 6,
           "isMatch": false,
-          "brand": "Hypnosezentrum Bern",
+          "brand": "Hypnose-Zentrum Bern",
           "rank": 2,
-          "rankChange": 1,
-          "scoreChange": 7.9,
-          "visibilityChange": 6,
-          "positionChange": 1.1,
-          "frequencyChange": 4,
+          "rankChange": null,
+          "scoreChange": 17.7,
+          "visibilityChange": 16,
+          "positionChange": null,
+          "frequencyChange": 6,
           "timeSeries": [
             {
-              "date": "2026-10-27",
-              "score": 15.88,
+              "date": "2026-12-01",
+              "score": 17.68,
               "visibility": 16,
-              "position": 1.75,
-              "rank": 3
-            },
-            {
-              "date": "2026-11-24",
-              "score": 23.8,
-              "visibility": 22,
-              "position": 2.81,
+              "position": 2,
               "rank": 2
             }
           ]
         },
         {
-          "avgScore": 12.2,
-          "avgVisibility": 12,
-          "avgPosition": 7.8,
+          "avgScore": 16.76,
+          "avgVisibility": 18,
+          "avgPosition": 7.6,
           "frequency": 5,
           "isMatch": false,
           "brand": "Angela Salzmann",
           "rank": 3,
-          "rankChange": -1,
-          "scoreChange": -4.2,
-          "visibilityChange": -6,
-          "positionChange": -1,
-          "frequencyChange": 0,
+          "rankChange": 1,
+          "scoreChange": 3.6,
+          "visibilityChange": 4,
+          "positionChange": 0,
+          "frequencyChange": 1,
           "timeSeries": [
             {
-              "date": "2026-10-27",
-              "score": 16.44,
-              "visibility": 18,
-              "position": 8.8,
-              "rank": 2
+              "date": "2026-11-03",
+              "score": 13.12,
+              "visibility": 14,
+              "position": 7.63,
+              "rank": 4
             },
             {
-              "date": "2026-11-24",
-              "score": 12.2,
-              "visibility": 12,
-              "position": 7.8,
+              "date": "2026-12-01",
+              "score": 16.76,
+              "visibility": 18,
+              "position": 7.6,
               "rank": 3
             }
           ]
         },
         {
-          "avgScore": 9.4,
+          "avgScore": 11.16,
           "avgVisibility": 10,
-          "avgPosition": 8.17,
+          "avgPosition": 2.63,
+          "frequency": 4,
+          "isMatch": false,
+          "brand": "Hypnose Emir Bern",
+          "rank": 4,
+          "rankChange": null,
+          "scoreChange": 11.2,
+          "visibilityChange": 10,
+          "positionChange": null,
+          "frequencyChange": 4,
+          "timeSeries": [
+            {
+              "date": "2026-12-01",
+              "score": 11.16,
+              "visibility": 10,
+              "position": 2.63,
+              "rank": 4
+            }
+          ]
+        },
+        {
+          "avgScore": 10.08,
+          "avgVisibility": 10,
+          "avgPosition": 3.67,
+          "frequency": 3,
+          "isMatch": false,
+          "brand": "Hypnosgood",
+          "rank": 5,
+          "rankChange": null,
+          "scoreChange": 10.1,
+          "visibilityChange": 10,
+          "positionChange": null,
+          "frequencyChange": 3,
+          "timeSeries": [
+            {
+              "date": "2026-12-01",
+              "score": 10.08,
+              "visibility": 10,
+              "position": 3.67,
+              "rank": 5
+            }
+          ]
+        },
+        {
+          "avgScore": 9.36,
+          "avgVisibility": 10,
+          "avgPosition": 8.33,
           "frequency": 3,
           "isMatch": false,
           "brand": "Carmen Klatt Hypnose",
-          "rank": 4,
+          "rank": 6,
           "rankChange": null,
           "scoreChange": 9.4,
           "visibilityChange": 10,
@@ -4036,183 +4077,137 @@
           "frequencyChange": 3,
           "timeSeries": [
             {
-              "date": "2026-10-27",
-              "score": 9.48,
-              "visibility": 10,
-              "position": 7.67,
-              "rank": 11
+              "date": "2026-11-03",
+              "score": 5.72,
+              "visibility": 6,
+              "position": 8.75,
+              "rank": 20
             },
             {
-              "date": "2026-11-24",
-              "score": 9.4,
+              "date": "2026-12-01",
+              "score": 9.36,
               "visibility": 10,
-              "position": 8.17,
-              "rank": 4
+              "position": 8.33,
+              "rank": 6
             }
           ]
         },
         {
-          "avgScore": 8.92,
-          "avgVisibility": 8,
-          "avgPosition": 1.67,
+          "avgScore": 8.96,
+          "avgVisibility": 10,
+          "avgPosition": 10.67,
           "frequency": 3,
           "isMatch": false,
-          "brand": "Janine Aerni",
-          "rank": 5,
-          "rankChange": 1,
-          "scoreChange": -1.4,
-          "visibilityChange": -2,
-          "positionChange": -0.3,
+          "brand": "Emanuel Bütler",
+          "rank": 7,
+          "rankChange": 0,
+          "scoreChange": -0.3,
+          "visibilityChange": 0,
+          "positionChange": 1.7,
           "frequencyChange": 0,
           "timeSeries": [
             {
-              "date": "2026-10-27",
-              "score": 10.36,
+              "date": "2026-11-03",
+              "score": 9.28,
               "visibility": 10,
-              "position": 2,
-              "rank": 6
+              "position": 9,
+              "rank": 7
             },
             {
-              "date": "2026-11-24",
-              "score": 8.92,
-              "visibility": 8,
-              "position": 1.67,
-              "rank": 5
-            }
-          ]
-        },
-        {
-          "avgScore": 8.72,
-          "avgVisibility": 8,
-          "avgPosition": 2.67,
-          "frequency": 3,
-          "isMatch": false,
-          "brand": "Dr. Med. Fatimah Saehrendt",
-          "rank": 6,
-          "rankChange": null,
-          "scoreChange": 8.7,
-          "visibilityChange": 8,
-          "positionChange": null,
-          "frequencyChange": 3,
-          "timeSeries": [
-            {
-              "date": "2026-11-24",
-              "score": 8.72,
-              "visibility": 8,
-              "position": 2.67,
-              "rank": 6
-            }
-          ]
-        },
-        {
-          "avgScore": 8.52,
-          "avgVisibility": 8,
-          "avgPosition": 4.17,
-          "frequency": 3,
-          "isMatch": false,
-          "brand": "Hypnosgood",
-          "rank": 7,
-          "rankChange": null,
-          "scoreChange": 8.5,
-          "visibilityChange": 8,
-          "positionChange": null,
-          "frequencyChange": 3,
-          "timeSeries": [
-            {
-              "date": "2026-11-24",
-              "score": 8.52,
-              "visibility": 8,
-              "position": 4.17,
+              "date": "2026-12-01",
+              "score": 8.96,
+              "visibility": 10,
+              "position": 10.67,
               "rank": 7
             }
           ]
         },
         {
-          "avgScore": 8.16,
+          "avgScore": 8.48,
           "avgVisibility": 8,
-          "avgPosition": 6.17,
+          "avgPosition": 4.33,
           "frequency": 3,
           "isMatch": false,
           "brand": "Hypnose Der Freude Bern",
           "rank": 8,
-          "rankChange": -1,
-          "scoreChange": -2,
-          "visibilityChange": -2,
-          "positionChange": 3,
+          "rankChange": -3,
+          "scoreChange": -3.2,
+          "visibilityChange": -4,
+          "positionChange": 1,
           "frequencyChange": 0,
           "timeSeries": [
             {
-              "date": "2026-10-27",
-              "score": 10.16,
-              "visibility": 10,
-              "position": 3.17,
-              "rank": 7
+              "date": "2026-11-03",
+              "score": 11.64,
+              "visibility": 12,
+              "position": 3.33,
+              "rank": 5
             },
             {
-              "date": "2026-11-24",
-              "score": 8.16,
+              "date": "2026-12-01",
+              "score": 8.48,
               "visibility": 8,
-              "position": 6.17,
+              "position": 4.33,
               "rank": 8
             }
           ]
         },
         {
-          "avgScore": 7.64,
+          "avgScore": 8.04,
           "avgVisibility": 8,
-          "avgPosition": 4.5,
-          "frequency": 2,
+          "avgPosition": 7,
+          "frequency": 3,
           "isMatch": false,
-          "brand": "Gesundheitspraxis Lüthi",
+          "brand": "Christiane Brönnimann",
           "rank": 9,
-          "rankChange": null,
-          "scoreChange": 7.6,
-          "visibilityChange": 8,
-          "positionChange": null,
-          "frequencyChange": 2,
+          "rankChange": -6,
+          "scoreChange": -9.9,
+          "visibilityChange": -12,
+          "positionChange": -1.9,
+          "frequencyChange": -2,
           "timeSeries": [
             {
-              "date": "2026-10-27",
-              "score": 7.76,
-              "visibility": 8,
-              "position": 3.25,
-              "rank": 15
+              "date": "2026-11-03",
+              "score": 17.96,
+              "visibility": 20,
+              "position": 8.9,
+              "rank": 3
             },
             {
-              "date": "2026-11-24",
-              "score": 7.64,
+              "date": "2026-12-01",
+              "score": 8.04,
               "visibility": 8,
-              "position": 4.5,
+              "position": 7,
               "rank": 9
             }
           ]
         },
         {
-          "avgScore": 7.08,
-          "avgVisibility": 6,
-          "avgPosition": 3.67,
+          "avgScore": 7.6,
+          "avgVisibility": 8,
+          "avgPosition": 10,
           "frequency": 3,
           "isMatch": false,
-          "brand": "Praxis Für Klinische Hypnose Bern",
+          "brand": "Fatimah Saehrendt",
           "rank": 10,
-          "rankChange": null,
-          "scoreChange": 7.1,
-          "visibilityChange": 6,
-          "positionChange": null,
-          "frequencyChange": 3,
+          "rankChange": -4,
+          "scoreChange": -2.3,
+          "visibilityChange": -2,
+          "positionChange": 5.2,
+          "frequencyChange": 0,
           "timeSeries": [
             {
-              "date": "2026-10-27",
-              "score": 6.28,
-              "visibility": 6,
-              "position": 3.25,
-              "rank": 18
+              "date": "2026-11-03",
+              "score": 9.88,
+              "visibility": 10,
+              "position": 4.83,
+              "rank": 6
             },
             {
-              "date": "2026-11-24",
-              "score": 7.08,
-              "visibility": 6,
-              "position": 3.67,
+              "date": "2026-12-01",
+              "score": 7.6,
+              "visibility": 8,
+              "position": 10,
               "rank": 10
             }
           ]
@@ -4222,213 +4217,213 @@
         {
           "prompt_id": "691a4c5cb8157e5fb746ccb5",
           "text": "Rauchstopp mit Hypnose in Bern",
-          "avgScore": 69.78,
-          "avgVisibility": 70.37,
-          "avgPosition": 1.68,
+          "avgScore": 77.48,
+          "avgVisibility": 77.78,
+          "avgPosition": 2.96,
           "aio": null,
           "rank": 1,
           "rankChange": 0,
-          "scoreChange": -12.6,
-          "visibilityChange": -14.8,
-          "positionChange": -1.9,
-          "frequencyChange": null
-        },
-        {
-          "prompt_id": "691a4c5cb8157e5fb746ccb6",
-          "text": "Abnehmen mit Hypnose Bern",
-          "avgScore": 44.04,
-          "avgVisibility": 37.04,
-          "avgPosition": 2.66,
-          "aio": null,
-          "rank": 2,
-          "rankChange": 1,
-          "scoreChange": 4.1,
-          "visibilityChange": -3.7,
-          "positionChange": -2.5,
+          "scoreChange": 7.6,
+          "visibilityChange": 7.4,
+          "positionChange": 1.4,
           "frequencyChange": null
         },
         {
           "prompt_id": "691a4c5cb8157e5fb746ccb4",
           "text": "Die besten Hypnotherapeuten in Bern",
-          "avgScore": 42.59,
-          "avgVisibility": 35.19,
-          "avgPosition": 2.79,
+          "avgScore": 46,
+          "avgVisibility": 42.59,
+          "avgPosition": 4.79,
           "aio": null,
-          "rank": 3,
+          "rank": 2,
           "rankChange": 1,
-          "scoreChange": 17.6,
-          "visibilityChange": 9.3,
-          "positionChange": -4.6,
+          "scoreChange": 21.1,
+          "visibilityChange": 16.7,
+          "positionChange": -3,
           "frequencyChange": null
         },
         {
-          "prompt_id": "691a4c5cb8157e5fb746ccb7",
-          "text": "Kinderhypnose Bern",
-          "avgScore": 3.48,
-          "avgVisibility": 3.7,
-          "avgPosition": 5.5,
+          "prompt_id": "691a4c5cb8157e5fb746ccb6",
+          "text": "Abnehmen mit Hypnose Bern",
+          "avgScore": 43.74,
+          "avgVisibility": 37.04,
+          "avgPosition": 3.11,
           "aio": null,
-          "rank": 4,
-          "rankChange": -2,
-          "scoreChange": -57.5,
-          "visibilityChange": -66.7,
-          "positionChange": -5.6,
+          "rank": 3,
+          "rankChange": -1,
+          "scoreChange": 15.1,
+          "visibilityChange": 5.6,
+          "positionChange": -5.5,
           "frequencyChange": null
         },
         {
           "prompt_id": "691a4c5cb8157e5fb746ccb8",
           "text": "Was kostet Hypnose in Bern",
-          "avgScore": 3.37,
-          "avgVisibility": 3.7,
-          "avgPosition": 7.5,
+          "avgScore": 34.89,
+          "avgVisibility": 27.78,
+          "avgPosition": 1.13,
+          "aio": null,
+          "rank": 4,
+          "rankChange": 1,
+          "scoreChange": 23.8,
+          "visibilityChange": 18.5,
+          "positionChange": -2.1,
+          "frequencyChange": null
+        },
+        {
+          "prompt_id": "691a4c5cb8157e5fb746ccb7",
+          "text": "Kinderhypnose Bern",
+          "avgScore": 2.19,
+          "avgVisibility": 1.85,
+          "avgPosition": 4,
           "aio": null,
           "rank": 5,
-          "rankChange": 0,
-          "scoreChange": -7,
-          "visibilityChange": -5.6,
-          "positionChange": 1.3,
+          "rankChange": -1,
+          "scoreChange": -17.1,
+          "visibilityChange": -16.7,
+          "positionChange": -3.6,
           "frequencyChange": null
         }
       ],
       "domains": [
         {
           "domain": "google.com",
-          "frequency": 18,
-          "url": "https://www.google.com/maps/place/Bern+Hypnose+-+Janine+Aerni/@46.9396777,7.4364773,17z/data=!3m1!4b1!4m6!3m5!1s0x478e3919098aba6d:0xc134d9016ead528c!8m2!3d46.9396777!4d7.4364773!16s%2Fg%2F11w9gt4g0k?hl=en&entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+          "frequency": 45,
+          "url": "https://www.google.com/maps/place/?q=place_id%3AChIJbbqKCRk5jkcRjFKtbgHZNME&hl=en",
           "title": "Bern Hypnose - Janine Aerni",
           "hit": false,
-          "avgVisibility": 50,
-          "avgPosition": 12,
-          "avgScore": 48,
+          "avgVisibility": 53.33,
+          "avgPosition": 10.7,
+          "avgScore": 52,
           "rank": 1,
           "rankChange": 0,
-          "positionChange": -7,
-          "frequencyChange": -44
+          "positionChange": -1.6,
+          "frequencyChange": 19
         },
         {
           "domain": "hypnoseverzeichnis.ch",
-          "frequency": 7,
+          "frequency": 6,
           "url": "https://www.hypnoseverzeichnis.ch/hypnosetherapie-bern",
           "title": "Bern Hypnosetherapeutin finden",
           "hit": false,
-          "avgVisibility": 85.71,
-          "avgPosition": 6.1,
-          "avgScore": 83,
+          "avgVisibility": 83.33,
+          "avgPosition": 5.6,
+          "avgScore": 81,
           "rank": 2,
           "rankChange": 1,
-          "positionChange": -0.9,
-          "frequencyChange": 1
-        },
-        {
-          "domain": "localsearch.ch",
-          "frequency": 6,
-          "url": "https://www.localsearch.ch/app/uploads/2024/12/603_Bern.pdf",
-          "title": "Melktechnik Wermelinger GmbH",
-          "hit": false,
-          "avgVisibility": 58.33,
-          "avgPosition": 9.1,
-          "avgScore": 58,
-          "rank": 3,
-          "rankChange": 6,
-          "positionChange": 0.1,
-          "frequencyChange": 3
-        },
-        {
-          "domain": "bern-hypnose.ch",
-          "frequency": 4,
-          "url": "https://bern-hypnose.ch/hypnosetherapie/abhaengigkeit/rauchstopp-mit-hypnose/",
-          "title": "Bern Hypnose – Janine Aerni",
-          "hit": true,
-          "avgVisibility": 75,
-          "avgPosition": 5,
-          "avgScore": 76,
-          "rank": 4,
-          "rankChange": 0,
-          "positionChange": 3,
+          "positionChange": -3.4,
           "frequencyChange": -1
+        },
+        {
+          "domain": "hypnotherapie-buetler.ch",
+          "frequency": 5,
+          "url": "https://www.hypnotherapie-buetler.ch/",
+          "title": "Hypnose Bern",
+          "hit": false,
+          "avgVisibility": 60,
+          "avgPosition": 11,
+          "avgScore": 57,
+          "rank": 3,
+          "rankChange": null,
+          "positionChange": null,
+          "frequencyChange": 5
         },
         {
           "domain": "search.ch",
           "frequency": 4,
-          "url": "https://search.ch/tel/Bern/Hypnotherapy.en.html",
-          "title": "11 entries for Hypnotherapy in Bern",
+          "url": "https://search.ch/tel/Bern/Hypnotherapie",
+          "title": "12 Einträge für Hypnotherapie in Bern",
           "hit": false,
           "avgVisibility": 62.5,
-          "avgPosition": 7.3,
-          "avgScore": 64,
-          "rank": 5,
-          "rankChange": -3,
-          "positionChange": -11.5,
-          "frequencyChange": -10
+          "avgPosition": 9.1,
+          "avgScore": 61,
+          "rank": 4,
+          "rankChange": -2,
+          "positionChange": -3.1,
+          "frequencyChange": -5
         },
         {
-          "domain": "hypnose-dachverband.ch",
+          "domain": "localsearch.ch",
           "frequency": 4,
-          "url": "https://hypnose-dachverband.ch/index.php/therapeuten-finden",
-          "title": "Unternehmenseinträge",
+          "url": "https://www.localsearch.ch/app/uploads/2024/12/603_Bern.pdf",
+          "title": "Melktechnik Wermelinger GmbH",
           "hit": false,
-          "avgVisibility": 62.5,
-          "avgPosition": 11.4,
-          "avgScore": 58,
-          "rank": 6,
+          "avgVisibility": 100,
+          "avgPosition": 13.5,
+          "avgScore": 84,
+          "rank": 5,
           "rankChange": null,
           "positionChange": null,
           "frequencyChange": 4
         },
         {
-          "domain": "fatimah-hypnose-bern.ch",
+          "domain": "bern-hypnose.ch",
           "frequency": 3,
-          "url": "https://www.fatimah-hypnose-bern.ch/",
-          "title": "Medizinische Hypnose Bern",
-          "hit": false,
+          "url": "https://bern-hypnose.ch/hypnosetherapie/abhaengigkeit/rauchstopp-mit-hypnose/",
+          "title": "Bern Hypnose – Rauchstopp mit Hypnose",
+          "hit": true,
           "avgVisibility": 100,
           "avgPosition": 1,
           "avgScore": 100,
-          "rank": 7,
-          "rankChange": null,
-          "positionChange": null,
-          "frequencyChange": 3
-        },
-        {
-          "domain": "hypnosgood.ch",
-          "frequency": 3,
-          "url": "https://hypnosgood.ch/rauchstopp/",
-          "title": "Hypnosgood – Jean Pierre Spack",
-          "hit": false,
-          "avgVisibility": 66.67,
-          "avgPosition": 4.2,
-          "avgScore": 71,
-          "rank": 8,
-          "rankChange": 2,
-          "positionChange": -5.8,
+          "rank": 6,
+          "rankChange": 1,
+          "positionChange": 0,
           "frequencyChange": 0
-        },
-        {
-          "domain": "hypnosecenter-be.ch",
-          "frequency": 3,
-          "url": "https://www.hypnosecenter-be.ch/",
-          "title": "Medizinisches Hypnosecenter Bern",
-          "hit": false,
-          "avgVisibility": 100,
-          "avgPosition": 5.2,
-          "avgScore": 95,
-          "rank": 9,
-          "rankChange": -4,
-          "positionChange": 0.2,
-          "frequencyChange": -1
         },
         {
           "domain": "hypnose-der-freude-bern.ch",
           "frequency": 3,
           "url": "https://www.hypnose-der-freude-bern.ch/",
-          "title": "Hypnose der Freude Bern – Rauchentwöhnung",
+          "title": "Website",
           "hit": false,
           "avgVisibility": 66.67,
+          "avgPosition": 4.2,
+          "avgScore": 71,
+          "rank": 7,
+          "rankChange": 1,
+          "positionChange": -1,
+          "frequencyChange": 0
+        },
+        {
+          "domain": "hypnosetherapie-onyx.ch",
+          "frequency": 3,
+          "url": "https://hypnosetherapie-onyx.ch/hypnose-tarife/",
+          "title": "Tarife | Hypnosetherapie Onyx Bern I Deutsch und Französisch",
+          "hit": false,
+          "avgVisibility": 83.33,
           "avgPosition": 7.2,
-          "avgScore": 67,
-          "rank": 10,
+          "avgScore": 79,
+          "rank": 8,
           "rankChange": -4,
-          "positionChange": -0.8,
+          "positionChange": 0.6,
+          "frequencyChange": -1
+        },
+        {
+          "domain": "hypnose-dachverband.ch",
+          "frequency": 3,
+          "url": "https://hypnose-dachverband.ch/index.php/therapeuten-finden",
+          "title": "Unternehmenseinträge",
+          "hit": false,
+          "avgVisibility": 66.67,
+          "avgPosition": 12.3,
+          "avgScore": 60,
+          "rank": 9,
+          "rankChange": null,
+          "positionChange": null,
+          "frequencyChange": 3
+        },
+        {
+          "domain": "fatimah-hypnose-bern.ch",
+          "frequency": 2,
+          "url": "https://www.fatimah-hypnose-bern.ch/",
+          "title": "Medizinische Hypnose Bern",
+          "hit": false,
+          "avgVisibility": 100,
+          "avgPosition": 2,
+          "avgScore": 99,
+          "rank": 10,
+          "rankChange": 0,
+          "positionChange": -4.3,
           "frequencyChange": -1
         }
       ]
@@ -4488,7 +4483,8 @@
       "2026-11-03",
       "2026-11-10",
       "2026-11-17",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-12-01"
     ],
     "firstRun": null,
     "brand_perception_display": true,
