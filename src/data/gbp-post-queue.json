@@ -1,13 +1,6 @@
 {
   "posts": [
     {
-      "slug": "ablauf-einer-kinderhypnose",
-      "title": "Ablauf einer Kinderhypnose",
-      "url": "https://bern-hypnose.ch/blog/ablauf-einer-kinderhypnose/",
-      "hasImage": true,
-      "scheduledFor": "2026-06-30T08:00:00.000Z"
-    },
-    {
       "slug": "loslassen-pause-durchstarten",
       "title": "Loslassen-Pause-Durchstarten!",
       "url": "https://bern-hypnose.ch/blog/loslassen-pause-durchstarten/",
@@ -30,5 +23,5 @@
     }
   ],
   "frequencyDays": 3.5,
-  "lastUpdated": "2026-10-27T07:04:24.304Z"
+  "lastUpdated": "2026-12-09T13:38:51.399Z"
 }
